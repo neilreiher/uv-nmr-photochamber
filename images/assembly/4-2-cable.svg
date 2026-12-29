@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="203" viewBox="0 28 800 203" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+<title id="t">The cable's outer jacket trimmed back and its two wires stripped</title>
+<desc id="d">Trim the outer jacket of the cable back so that both wires are free. Then strip about 15 mm from each wire.</desc>
+<rect y="28" width="800" height="203" rx="12" fill="#fff"/>
+<g transform="translate(-30 0)">
+<path d="M434 125L431.3 124.8L428.7 124.5L426.2 124.1L423.8 123.6L421.6 123L419.4 122.3L417.3 121.6L415.2 120.7L413.2 119.8L411.3 118.9L409.3 117.9L407.4 116.8L405.4 115.8L403.5 114.7L401.5 113.6L399.5 112.6L397.4 111.5L395.3 110.5L393 109.4L390.7 108.5L388.3 107.6L385.8 106.7L383.2 105.9L380.4 105.2L377.4 104.6L374.3 104L371 103.6L367.6 103.3L363.9 103.1L360 103L230 103" fill="none" stroke="#1f2937" stroke-width="13" stroke-linecap="butt"/><path d="M434 125L431.3 124.8L428.7 124.5L426.2 124.1L423.8 123.6L421.6 123L419.4 122.3L417.3 121.6L415.2 120.7L413.2 119.8L411.3 118.9L409.3 117.9L407.4 116.8L405.4 115.8L403.5 114.7L401.5 113.6L399.5 112.6L397.4 111.5L395.3 110.5L393 109.4L390.7 108.5L388.3 107.6L385.8 106.7L383.2 105.9L380.4 105.2L377.4 104.6L374.3 104L371 103.6L367.6 103.3L363.9 103.1L360 103L230 103" fill="none" stroke="#ffffff" stroke-width="9.6" stroke-linecap="butt"/>
+<g transform="translate(231.0 103.0) rotate(180.0)"><rect x="0" y="-4" width="61.0" height="8" rx="2" fill="#f4e3cf" stroke="#1f2937" stroke-width="1.5"/><path d="M5.0 4L10.0 -4M12.0 4L17.0 -4M19.0 4L24.0 -4M26.0 4L31.0 -4M33.0 4L38.0 -4M40.0 4L45.0 -4M47.0 4L52.0 -4M54.0 4L59.0 -4" stroke="#1f2937" stroke-width="1.2" fill="none"/></g>
+<path d="M434 135L431.3 135.2L428.7 135.5L426.2 135.9L423.8 136.4L421.6 137L419.4 137.7L417.3 138.4L415.2 139.3L413.2 140.2L411.3 141.1L409.3 142.1L407.4 143.2L405.4 144.2L403.5 145.3L401.5 146.4L399.5 147.4L397.4 148.5L395.3 149.5L393 150.6L390.7 151.5L388.3 152.4L385.8 153.3L383.2 154.1L380.4 154.8L377.4 155.4L374.3 156L371 156.4L367.6 156.7L363.9 156.9L360 157L230 157" fill="none" stroke="#1f2937" stroke-width="13" stroke-linecap="butt"/><path d="M434 135L431.3 135.2L428.7 135.5L426.2 135.9L423.8 136.4L421.6 137L419.4 137.7L417.3 138.4L415.2 139.3L413.2 140.2L411.3 141.1L409.3 142.1L407.4 143.2L405.4 144.2L403.5 145.3L401.5 146.4L399.5 147.4L397.4 148.5L395.3 149.5L393 150.6L390.7 151.5L388.3 152.4L385.8 153.3L383.2 154.1L380.4 154.8L377.4 155.4L374.3 156L371 156.4L367.6 156.7L363.9 156.9L360 157L230 157" fill="none" stroke="#4b5560" stroke-width="9.6" stroke-linecap="butt"/>
+<g transform="translate(231.0 157.0) rotate(180.0)"><rect x="0" y="-4" width="61.0" height="8" rx="2" fill="#f4e3cf" stroke="#1f2937" stroke-width="1.5"/><path d="M5.0 4L10.0 -4M12.0 4L17.0 -4M19.0 4L24.0 -4M26.0 4L31.0 -4M33.0 4L38.0 -4M40.0 4L45.0 -4M47.0 4L52.0 -4M54.0 4L59.0 -4" stroke="#1f2937" stroke-width="1.2" fill="none"/></g>
+<rect x="420" y="116" width="184" height="28" rx="4" fill="#4b5560" stroke="#1f2937" stroke-width="1.6"/>
+<g stroke="#1f2937" stroke-width="1.6"><path d="M604 114h22l10 -8h54v48h-54l-10 -8h-22z" fill="#8a949e"/><rect x="674" y="119" width="16" height="22" rx="2" fill="#fff"/></g>
+<path d="M170 71V85M230 71V85M170 78H230" stroke="#1f2937" stroke-width="1.6" fill="none"/>
+<text x="200.0" y="66.0" font-size="23" text-anchor="middle" fill="#1f2937">15 mm</text>
+<path d="M480.0 183.0L480.0 132.0" stroke="#1f2937" stroke-width="1.6" fill="none"/>
+<circle cx="480.0" cy="132.0" r="3.6" fill="#1f2937"/>
+<text x="480.0" y="205.0" font-size="23" text-anchor="middle" fill="#1f2937">outer jacket</text>
+<text x="300.0" y="190.0" font-size="23" text-anchor="middle" fill="#1f2937">two wires</text>
+<text x="645.0" y="205.0" font-size="23" text-anchor="middle" fill="#1f2937">socket</text>
+</g>
+</svg>

@@ -90,9 +90,10 @@ Both are the author's saved Bambu Studio projects for this build. Only an accoun
 - `images/fusion/`: screenshots of Autodesk Fusion with version 47 open.
 - `images/solidcraft/`: 46 screenshots of SolidCraft, one per build step, and one sheet with all of them.
 - `images/comparison/`: each part in Fusion and SolidCraft, side by side.
+- `images/assembly/`: the drawings in the assembly guide, all SVG. The parts are line drawings with hidden lines removed, projected or cut from the STEP files in `cad/fusion/step/` and `cad/corner-posts/`. The screws, nuts and inserts are drawn from the sizes in `BOM.md`. The fan's blades, the tubes' caps, the wiring, the tools and the light source are simplified stand-ins.
 - `images/assembly-overview.png` and `images/assembly-exploded.png`: drawn from the assembly STEP in `cad/fusion/step/`.
 - `images/parts-overview.png`: drawn from the original print files.
 - `images/design-notes/`: five pages of the author's hand sketches, photographed, cropped, straightened and turned to black on white.
-- `images/wiring/`: four photos of the fan's wiring in the author's build, cropped, and one diagram.
+- `images/wiring/`: a diagram of the finished fan wiring, drawn from photos of the author's build.
 - `images/corner_posts_v2_labels.png`: drawn from the corner post files.
 - `images/fit/`: the coupons, drawn from their STL files, and two diagrams for the cut list and the coupon test.
