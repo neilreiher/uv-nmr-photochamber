@@ -1,0 +1,192 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "collar_od",
+    "expression": "26 mm",
+    "comment": "outside"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lamp_bore",
+    "expression": "11.514 mm",
+    "comment": "slip fit on the 11.3 lamp flange"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "collar_h",
+    "expression": "12 mm",
+    "comment": "height"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_lid",
+    "expression": "81.5 mm",
+    "comment": "top of the lid, where the collar rests"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "insert_d",
+    "expression": "4 mm",
+    "comment": "pocket for the M3 x 6 heat-set insert"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "insert_depth",
+    "expression": "6 mm",
+    "comment": "pocket depth"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "screw_d",
+    "expression": "3.2 mm",
+    "comment": "clearance for the screw tip"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_screw",
+    "expression": "88 mm",
+    "comment": "height of the lock screw"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Collar ring",
+    "offset": "z_lid"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "collar_od"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "lamp_bore"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "collar_h",
+    "sketch": "Collar ring",
+    "name": "Collar",
+    "operation": "new",
+    "body_name": "Clamp collar"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Insert pocket sketch",
+    "offset": "collar_od/2"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     "-z_screw"
+    ],
+    "diameter": "insert_d"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "insert_depth",
+    "sketch": "Insert pocket sketch",
+    "name": "Insert pocket",
+    "operation": "cut",
+    "direction": "negative"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Screw tip sketch",
+    "offset": "collar_od/2 - insert_depth"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     "-z_screw"
+    ],
+    "diameter": "screw_d"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "collar_od/2 - insert_depth",
+    "sketch": "Screw tip sketch",
+    "name": "Screw tip hole",
+    "operation": "cut",
+    "direction": "negative"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Clamp collar"
+    ],
+    "color": "#b8403a",
+    "name": "Photochamber clamp collar"
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Clamp collar",
+    "point": [
+     9,
+     0,
+     81.5
+    ]
+   }
+  }
+ ]
+}

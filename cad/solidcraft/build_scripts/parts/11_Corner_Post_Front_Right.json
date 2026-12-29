@@ -1,0 +1,1053 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "leg",
+    "expression": "25.4 mm",
+    "comment": "outer length of both legs"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "t_side",
+    "expression": "3.85 mm",
+    "comment": "leg along the side pane, picked in the fit test"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "t_door",
+    "expression": "3.72 mm",
+    "comment": "leg along the door, thinner so the door slides"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "post_len",
+    "expression": "194 mm",
+    "comment": "length, same as the panes"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "groove_out",
+    "expression": "89.5 mm",
+    "comment": "pane groove, outer wall from center"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "label_depth",
+    "expression": "0.6 mm",
+    "comment": "depth of the recessed label"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "clip",
+    "expression": "3 mm",
+    "comment": "clipped corners that mark the door leg"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "L profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(groove_out - 0 mm)",
+      "(groove_out - 0 mm)"
+     ],
+     [
+      "(groove_out - 0 mm)",
+      "(groove_out - leg)"
+     ],
+     [
+      "(groove_out - t_door)",
+      "(groove_out - leg)"
+     ],
+     [
+      "(groove_out - t_door)",
+      "(groove_out - t_side)"
+     ],
+     [
+      "(groove_out - leg)",
+      "(groove_out - t_side)"
+     ],
+     [
+      "(groove_out - leg)",
+      "(groove_out - 0 mm)"
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "post_len",
+    "sketch": "L profile",
+    "name": "Post",
+    "operation": "new",
+    "body_name": "Corner post"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "Clipped corners sketch",
+    "offset": "groove_out - t_door"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(groove_out - leg)",
+      0
+     ],
+     [
+      "(groove_out - leg + clip)",
+      0
+     ],
+     [
+      "(groove_out - leg)",
+      "clip"
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(groove_out - leg)",
+      "post_len"
+     ],
+     [
+      "(groove_out - leg + clip)",
+      "post_len"
+     ],
+     [
+      "(groove_out - leg)",
+      "post_len - clip"
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "t_door",
+    "sketch": "Clipped corners sketch",
+    "name": "Clipped corners",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Label sketch",
+    "plane": {
+     "origin": [
+      "(groove_out - (leg + t_door)/2)",
+      "(groove_out - t_side)",
+      "post_len/2"
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -8.45,
+      -20.5
+     ],
+     [
+      -8.45,
+      -13.5
+     ],
+     [
+      -6.1751,
+      -13.5
+     ],
+     [
+      -5.25,
+      -14.6449
+     ],
+     [
+      -5.25,
+      -16.3051
+     ],
+     [
+      -6.1751,
+      -17.45
+     ],
+     [
+      -6.2912,
+      -17.45
+     ],
+     [
+      -5.1119,
+      -20.2933
+     ],
+     [
+      -5.6104,
+      -20.5
+     ],
+     [
+      -6.0005,
+      -20.5
+     ],
+     [
+      -7.2655,
+      -17.45
+     ],
+     [
+      -7.55,
+      -17.45
+     ],
+     [
+      -7.55,
+      -20.5
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -7.55,
+      -14.4
+     ],
+     [
+      -7.55,
+      -16.55
+     ],
+     [
+      -7.0546,
+      -16.55
+     ],
+     [
+      -6.7217,
+      -16.4119
+     ],
+     [
+      -6.6645,
+      -16.55
+     ],
+     [
+      -6.6049,
+      -16.55
+     ],
+     [
+      -6.15,
+      -15.9869
+     ],
+     [
+      -6.15,
+      -14.9631
+     ],
+     [
+      -6.6049,
+      -14.4
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -3.55,
+      -13.5
+     ],
+     [
+      -3.55,
+      -20.5
+     ],
+     [
+      -4.45,
+      -20.5
+     ],
+     [
+      -4.45,
+      -13.5
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.45,
+      -17.572
+     ],
+     [
+      -1.37,
+      -17.572
+     ],
+     [
+      -1.37,
+      -16.672
+     ],
+     [
+      0.45,
+      -16.672
+     ],
+     [
+      0.45,
+      -19.3551
+     ],
+     [
+      -0.4751,
+      -20.5
+     ],
+     [
+      -1.8249,
+      -20.5
+     ],
+     [
+      -2.75,
+      -19.3551
+     ],
+     [
+      -2.75,
+      -14.6449
+     ],
+     [
+      -1.8249,
+      -13.5
+     ],
+     [
+      -0.4751,
+      -13.5
+     ],
+     [
+      0.45,
+      -14.6449
+     ],
+     [
+      0.45,
+      -15.742
+     ],
+     [
+      -0.45,
+      -15.742
+     ],
+     [
+      -0.45,
+      -14.9631
+     ],
+     [
+      -0.9049,
+      -14.4
+     ],
+     [
+      -1.3951,
+      -14.4
+     ],
+     [
+      -1.85,
+      -14.9631
+     ],
+     [
+      -1.85,
+      -19.0369
+     ],
+     [
+      -1.3951,
+      -19.6
+     ],
+     [
+      -0.9049,
+      -19.6
+     ],
+     [
+      -0.45,
+      -19.0369
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -9.6,
+      -3.5
+     ],
+     [
+      -6.4,
+      -3.5
+     ],
+     [
+      -6.4,
+      -4.4
+     ],
+     [
+      -8.7,
+      -4.4
+     ],
+     [
+      -8.7,
+      -6.428
+     ],
+     [
+      -6.745,
+      -6.428
+     ],
+     [
+      -6.745,
+      -7.328
+     ],
+     [
+      -8.7,
+      -7.328
+     ],
+     [
+      -8.7,
+      -10.5
+     ],
+     [
+      -9.6,
+      -10.5
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -5.6,
+      -10.5
+     ],
+     [
+      -5.6,
+      -3.5
+     ],
+     [
+      -3.3251,
+      -3.5
+     ],
+     [
+      -2.4,
+      -4.6449
+     ],
+     [
+      -2.4,
+      -6.3051
+     ],
+     [
+      -3.3251,
+      -7.45
+     ],
+     [
+      -3.4412,
+      -7.45
+     ],
+     [
+      -2.2619,
+      -10.2933
+     ],
+     [
+      -2.7604,
+      -10.5
+     ],
+     [
+      -3.1505,
+      -10.5
+     ],
+     [
+      -4.4155,
+      -7.45
+     ],
+     [
+      -4.7,
+      -7.45
+     ],
+     [
+      -4.7,
+      -10.5
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -4.7,
+      -4.4
+     ],
+     [
+      -4.7,
+      -6.55
+     ],
+     [
+      -4.2046,
+      -6.55
+     ],
+     [
+      -3.8717,
+      -6.4119
+     ],
+     [
+      -3.8145,
+      -6.55
+     ],
+     [
+      -3.7549,
+      -6.55
+     ],
+     [
+      -3.3,
+      -5.9869
+     ],
+     [
+      -3.3,
+      -4.9631
+     ],
+     [
+      -3.7549,
+      -4.4
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.4,
+      6.5
+     ],
+     [
+      -0.4,
+      0.6449
+     ],
+     [
+      -1.3251,
+      -0.5
+     ],
+     [
+      -2.6749,
+      -0.5
+     ],
+     [
+      -3.6,
+      0.6449
+     ],
+     [
+      -3.6,
+      6.5
+     ],
+     [
+      -2.7,
+      6.5
+     ],
+     [
+      -2.7,
+      0.9631
+     ],
+     [
+      -2.2451,
+      0.4
+     ],
+     [
+      -1.7549,
+      0.4
+     ],
+     [
+      -1.3,
+      0.9631
+     ],
+     [
+      -1.3,
+      6.5
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.4,
+      9.5
+     ],
+     [
+      -1.4,
+      9.5
+     ],
+     [
+      -1.4,
+      15.0
+     ],
+     [
+      -5.0,
+      15.0
+     ],
+     [
+      0.0,
+      20.5
+     ],
+     [
+      5.0,
+      15.0
+     ],
+     [
+      1.4,
+      15.0
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      4.45,
+      -13.5
+     ],
+     [
+      4.45,
+      -20.5
+     ],
+     [
+      3.55,
+      -20.5
+     ],
+     [
+      3.55,
+      -17.328
+     ],
+     [
+      2.15,
+      -17.328
+     ],
+     [
+      2.15,
+      -20.5
+     ],
+     [
+      1.25,
+      -20.5
+     ],
+     [
+      1.25,
+      -13.5
+     ],
+     [
+      2.15,
+      -13.5
+     ],
+     [
+      2.15,
+      -16.428
+     ],
+     [
+      3.55,
+      -16.428
+     ],
+     [
+      3.55,
+      -13.5
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.25,
+      -13.5
+     ],
+     [
+      8.45,
+      -13.5
+     ],
+     [
+      8.45,
+      -14.4
+     ],
+     [
+      7.3,
+      -14.4
+     ],
+     [
+      7.3,
+      -20.5
+     ],
+     [
+      6.4,
+      -20.5
+     ],
+     [
+      6.4,
+      -14.4
+     ],
+     [
+      5.25,
+      -14.4
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.6749,
+      -10.5
+     ],
+     [
+      -1.6,
+      -9.3551
+     ],
+     [
+      -1.6,
+      -4.6449
+     ],
+     [
+      -0.6749,
+      -3.5
+     ],
+     [
+      0.6749,
+      -3.5
+     ],
+     [
+      1.6,
+      -4.6449
+     ],
+     [
+      1.6,
+      -9.3551
+     ],
+     [
+      0.6749,
+      -10.5
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -0.2451,
+      -9.6
+     ],
+     [
+      0.2451,
+      -9.6
+     ],
+     [
+      0.7,
+      -9.0369
+     ],
+     [
+      0.7,
+      -4.9631
+     ],
+     [
+      0.2451,
+      -4.4
+     ],
+     [
+      -0.2451,
+      -4.4
+     ],
+     [
+      -0.7,
+      -4.9631
+     ],
+     [
+      -0.7,
+      -9.0369
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      3.3,
+      -6.419
+     ],
+     [
+      3.3,
+      -10.5
+     ],
+     [
+      2.4,
+      -10.5
+     ],
+     [
+      2.4,
+      -3.5
+     ],
+     [
+      3.1613,
+      -3.5
+     ],
+     [
+      4.7,
+      -7.581
+     ],
+     [
+      4.7,
+      -3.5
+     ],
+     [
+      5.6,
+      -3.5
+     ],
+     [
+      5.6,
+      -10.5
+     ],
+     [
+      4.8387,
+      -10.5
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      6.4,
+      -3.5
+     ],
+     [
+      9.6,
+      -3.5
+     ],
+     [
+      9.6,
+      -4.4
+     ],
+     [
+      8.45,
+      -4.4
+     ],
+     [
+      8.45,
+      -10.5
+     ],
+     [
+      7.55,
+      -10.5
+     ],
+     [
+      7.55,
+      -4.4
+     ],
+     [
+      6.4,
+      -4.4
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.3,
+      2.245
+     ],
+     [
+      1.3,
+      -0.5
+     ],
+     [
+      0.4,
+      -0.5
+     ],
+     [
+      0.4,
+      6.5
+     ],
+     [
+      2.6749,
+      6.5
+     ],
+     [
+      3.6,
+      5.3551
+     ],
+     [
+      3.6,
+      3.3899
+     ],
+     [
+      2.6749,
+      2.245
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      1.3,
+      3.145
+     ],
+     [
+      2.2451,
+      3.145
+     ],
+     [
+      2.7,
+      3.7081
+     ],
+     [
+      2.7,
+      5.0369
+     ],
+     [
+      2.2451,
+      5.6
+     ],
+     [
+      1.3,
+      5.6
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "label_depth",
+    "sketch": "Label sketch",
+    "name": "Recessed label",
+    "operation": "cut",
+    "direction": "negative"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Corner post"
+    ],
+    "color": "#d9d6cc",
+    "name": "Photochamber corner post"
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Corner post",
+    "point": [
+     75,
+     89.5,
+     97
+    ]
+   }
+  }
+ ]
+}

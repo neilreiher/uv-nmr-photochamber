@@ -1,0 +1,514 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "chamber_od",
+    "expression": "60 mm",
+    "comment": "chamber outside"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "n_tubes",
+    "expression": "12",
+    "comment": "number of NMR tubes",
+    "unit": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_r",
+    "expression": "19 mm",
+    "comment": "radius of the tube ring"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "key_angle",
+    "expression": "15 deg",
+    "comment": "where the lid key sits",
+    "unit": "deg"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "liner_ri",
+    "expression": "23.75 mm",
+    "comment": "liner groove, inner radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "liner_ro",
+    "expression": "25.95 mm",
+    "comment": "liner groove, outer radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_sleeve",
+    "expression": "40 mm",
+    "comment": "bottom of the sleeves"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_tongue",
+    "expression": "72 mm",
+    "comment": "bottom of the tongue"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_disc",
+    "expression": "76.5 mm",
+    "comment": "underside of the disc"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_lid",
+    "expression": "81.5 mm",
+    "comment": "top of the lid"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tongue_d",
+    "expression": "53.7 mm",
+    "comment": "tongue, fits the 54 bore"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lamp_sleeve_d",
+    "expression": "14 mm",
+    "comment": "lamp sleeve outside"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lamp_bore",
+    "expression": "11.6 mm",
+    "comment": "lamp bore"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "sleeve_d",
+    "expression": "7.7 mm",
+    "comment": "tube sleeve outside"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tube_bore",
+    "expression": "5.8 mm",
+    "comment": "tube bore, widened June 24"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_bore",
+    "expression": "6 mm",
+    "comment": "wider bore at the top, takes the plug"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "liner_z",
+    "expression": "74.5 mm",
+    "comment": "top of the liner groove"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "key_w",
+    "expression": "7.6 mm",
+    "comment": "key width"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "key_r0",
+    "expression": "27 mm",
+    "comment": "key, inner face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "key_r1",
+    "expression": "30 mm",
+    "comment": "key, outer face"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "key_z",
+    "expression": "70.5 mm",
+    "comment": "bottom of the key"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Disc outline",
+    "offset": "z_disc"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "chamber_od"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_lid - z_disc",
+    "sketch": "Disc outline",
+    "name": "Disc",
+    "operation": "new",
+    "body_name": "Chamber lid"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Tongue outline",
+    "offset": "z_tongue"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "tongue_d"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_disc - z_tongue",
+    "sketch": "Tongue outline",
+    "name": "Tongue",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Lamp sleeve sketch",
+    "offset": "z_sleeve"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "lamp_sleeve_d"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_tongue - z_sleeve",
+    "sketch": "Lamp sleeve sketch",
+    "name": "Lamp sleeve",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Tube sleeve sketch",
+    "offset": "z_sleeve"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "ring_r",
+     0
+    ],
+    "diameter": "sleeve_d"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_tongue - z_sleeve",
+    "sketch": "Tube sleeve sketch",
+    "name": "Tube sleeve",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Tube sleeve"
+    ],
+    "axis": "Z",
+    "count": "n_tubes",
+    "name": "Tube sleeves"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Liner groove sketch",
+    "offset": "z_tongue"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "2*liner_ro"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "2*liner_ri"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "liner_z - z_tongue",
+    "sketch": "Liner groove sketch",
+    "name": "Liner groove",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Lamp bore sketch",
+    "offset": "z_sleeve"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "lamp_bore"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_lid - z_sleeve",
+    "sketch": "Lamp bore sketch",
+    "name": "Lamp bore",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Tube bore sketch",
+    "offset": "z_sleeve"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "ring_r",
+     0
+    ],
+    "diameter": "tube_bore"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_tongue - z_sleeve",
+    "sketch": "Tube bore sketch",
+    "name": "Tube bore",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Top bore sketch",
+    "offset": "z_tongue"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "ring_r",
+     0
+    ],
+    "diameter": "top_bore"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_lid - z_tongue",
+    "sketch": "Top bore sketch",
+    "name": "Top bore",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Tube bore",
+     "Top bore"
+    ],
+    "axis": "Z",
+    "count": "n_tubes",
+    "name": "Tube bores"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Key sketch",
+    "offset": "key_z"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "(key_r0)*cos(key_angle) - (-(key_w)/2)*sin(key_angle)",
+      "(key_r0)*sin(key_angle) + (-(key_w)/2)*cos(key_angle)"
+     ],
+     [
+      "(key_r1)*cos(key_angle) - (-(key_w)/2)*sin(key_angle)",
+      "(key_r1)*sin(key_angle) + (-(key_w)/2)*cos(key_angle)"
+     ],
+     [
+      "(key_r1)*cos(key_angle) - ((key_w)/2)*sin(key_angle)",
+      "(key_r1)*sin(key_angle) + ((key_w)/2)*cos(key_angle)"
+     ],
+     [
+      "(key_r0)*cos(key_angle) - ((key_w)/2)*sin(key_angle)",
+      "(key_r0)*sin(key_angle) + ((key_w)/2)*cos(key_angle)"
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_disc - key_z",
+    "sketch": "Key sketch",
+    "name": "Lid key",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Chamber lid"
+    ],
+    "color": "#2fa58a",
+    "name": "Photochamber chamber lid"
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Chamber lid",
+    "point": [
+     12,
+     0,
+     81.5
+    ]
+   }
+  }
+ ]
+}

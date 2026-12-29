@@ -1,0 +1,418 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_w",
+    "expression": "126 mm",
+    "comment": "square flange"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_t",
+    "expression": "6 mm",
+    "comment": "flange thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_r",
+    "expression": "13 mm",
+    "comment": "flange corner radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cone_r0",
+    "expression": "55.97 mm",
+    "comment": "outer cone radius at the flange"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_seat",
+    "expression": "39.3 mm",
+    "comment": "where the chamber sits"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_top",
+    "expression": "43.3 mm",
+    "comment": "top of the socket"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "socket_d",
+    "expression": "60.1 mm",
+    "comment": "socket for the 60 mm chamber"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cone_r1",
+    "expression": "socket_d/2 + 1 mm",
+    "comment": "outer cone radius at the top, 1 mm under the socket wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "socket_wall",
+    "expression": "3 mm",
+    "comment": "wall around the socket"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "duct_r0",
+    "expression": "58.005 mm",
+    "comment": "duct radius at the fan"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "duct_r1",
+    "expression": "52.97 mm",
+    "comment": "duct radius above the flange"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "duct_r2",
+    "expression": "25 mm",
+    "comment": "duct radius at the chamber"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "fan_xy",
+    "expression": "52.5 mm",
+    "comment": "fan screw position"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "screw_d",
+    "expression": "4.5 mm",
+    "comment": "M4 clearance"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "head_d",
+    "expression": "8.5 mm",
+    "comment": "screw head recess"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "head_z",
+    "expression": "3 mm",
+    "comment": "floor of the head recess"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Flange outline"
+   }
+  },
+  {
+   "command": "sketch.rectangle.rounded",
+   "params": {
+    "p0": [
+     "-flange_w/2",
+     "-flange_w/2"
+    ],
+    "p1": [
+     "flange_w/2",
+     "flange_w/2"
+    ],
+    "radius": "flange_r"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "flange_t",
+    "sketch": "Flange outline",
+    "name": "Flange",
+    "operation": "new",
+    "body_name": "Fan cone"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Cone profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      "cone_r0",
+      0
+     ],
+     [
+      "cone_r0",
+      "-flange_t"
+     ],
+     [
+      "cone_r1",
+      "-z_seat"
+     ],
+     [
+      "socket_d/2+socket_wall",
+      "-z_seat"
+     ],
+     [
+      "socket_d/2+socket_wall",
+      "-z_top"
+     ],
+     [
+      0,
+      "-z_top"
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Z",
+    "sketch": "Cone profile",
+    "name": "Cone and socket wall",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Duct profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      "duct_r0",
+      0
+     ],
+     [
+      "duct_r1",
+      "-flange_t"
+     ],
+     [
+      "duct_r2",
+      "-z_seat"
+     ],
+     [
+      "socket_d/2",
+      "-z_seat"
+     ],
+     [
+      "socket_d/2",
+      "-z_top"
+     ],
+     [
+      0,
+      "-z_top"
+     ]
+    ],
+    "closed": true,
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Z",
+    "sketch": "Duct profile",
+    "name": "Air duct and chamber socket",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Fan screw holes sketch"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "fan_xy",
+     "fan_xy"
+    ],
+    "diameter": "screw_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "fan_xy",
+     "-fan_xy"
+    ],
+    "diameter": "screw_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-fan_xy",
+     "fan_xy"
+    ],
+    "diameter": "screw_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-fan_xy",
+     "-fan_xy"
+    ],
+    "diameter": "screw_d"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "flange_t",
+    "sketch": "Fan screw holes sketch",
+    "name": "Fan screw holes",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Screw head recesses sketch",
+    "offset": "head_z"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "fan_xy",
+     "fan_xy"
+    ],
+    "diameter": "head_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "fan_xy",
+     "-fan_xy"
+    ],
+    "diameter": "head_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-fan_xy",
+     "fan_xy"
+    ],
+    "diameter": "head_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-fan_xy",
+     "-fan_xy"
+    ],
+    "diameter": "head_d"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "flange_t - head_z",
+    "sketch": "Screw head recesses sketch",
+    "name": "Screw head recesses",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Fan cone"
+    ],
+    "color": "#6a3f94",
+    "name": "Photochamber fan cone"
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Fan cone",
+    "point": [
+     60,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

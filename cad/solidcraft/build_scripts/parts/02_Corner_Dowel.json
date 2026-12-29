@@ -1,0 +1,198 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "dowel_sq",
+    "expression": "12.5 mm",
+    "comment": "width of the square dowel"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "dowel_len",
+    "expression": "213 mm",
+    "comment": "length"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "end_chamfer",
+    "expression": "0.75 mm",
+    "comment": "chamfer on both ends"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "insert_d",
+    "expression": "4 mm",
+    "comment": "pocket for the M3 x 6 heat-set insert"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "insert_depth",
+    "expression": "8 mm",
+    "comment": "pocket depth"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "mouth_chamfer",
+    "expression": "0.5 mm",
+    "comment": "lead-in for the insert"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Dowel section"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "-dowel_sq/2",
+     "-dowel_sq/2"
+    ],
+    "p1": [
+     "dowel_sq/2",
+     "dowel_sq/2"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "dowel_len",
+    "sketch": "Dowel section",
+    "name": "Dowel",
+    "operation": "new",
+    "body_name": "Corner dowel"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      6.25,
+      0,
+      0
+     ],
+     [
+      6.25,
+      0,
+      213
+     ],
+     [
+      -6.25,
+      0,
+      0
+     ],
+     [
+      -6.25,
+      0,
+      213
+     ],
+     [
+      0,
+      6.25,
+      0
+     ],
+     [
+      0,
+      6.25,
+      213
+     ],
+     [
+      0,
+      -6.25,
+      0
+     ],
+     [
+      0,
+      -6.25,
+      213
+     ]
+    ],
+    "distance": "end_chamfer",
+    "name": "End chamfers"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Insert pocket sketch"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "insert_d"
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "insert_depth",
+    "sketch": "Insert pocket sketch",
+    "name": "Insert pocket",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      2,
+      0,
+      0
+     ]
+    ],
+    "distance": "mouth_chamfer",
+    "name": "Pocket lead-in"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Corner dowel"
+    ],
+    "color": "#8a5f3a",
+    "name": "Photochamber corner dowel"
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Corner dowel",
+    "point": [
+     0,
+     -6.25,
+     100
+    ]
+   }
+  }
+ ]
+}

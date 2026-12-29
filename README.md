@@ -1,30 +1,98 @@
 # UV NMR Photochamber
 
-A 3D-printed, UV-shielded benchtop photochemistry chamber for running twelve simultaneous NMR-tube photoreactions around a central ~400 nm UV diode.
+A 3D-printed benchtop chamber that holds twelve standard 5 mm NMR tubes at the same distance from one central UV light source. A fan cools it from below, and an amber acrylic cage surrounds it.
 
-Full build guide: *link to the replication guide goes here — currently in editorial review; repo is private until publication*
+![The photochamber assembly](images/assembly-overview.png)
 
-## What it is
+*The cage with thin acrylic panes and the four corner posts (blue). The light source, the tubes and the hardware aren't shown.*
 
-- 3D-printed cylindrical chamber holding 12 standard NMR tubes in a ring around a central UV diode
-- Fan-cooled base, UV-blocking amber acrylic (#2422) cage
-- Structural parts print in PCTG on a Bambu Lab P1S
-- Designed in Autodesk Fusion 360, largely AI-assisted (see the guide's Section 7 for the workflow)
+The design is meant to be changed. The SolidCraft files in [`cad/solidcraft/`](cad/solidcraft/) are the main editable set: every part has its full history and named sizes, and SolidCraft is a free program for Mac, Windows and Linux. The original Autodesk Fusion design and STEP files for any other CAD program are here too. [How to modify the design](docs/MODIFYING.md) says which file to open.
 
-## Repository contents
+## What's in this repository
 
-- `stl/` — print-ready meshes
-- `3mf/` — Bambu Studio project files with orientation and settings baked in
-- `cad/` — Fusion archive (`.f3d`) plus STEP exports
-- `cutlists/` — acrylic cut lists (1/4 in. baseline + 1/8 in. adaptation)
-- `images/` — sketches, CAD renders, and build photos
-- `docs/` — assembly guide, markdown mirror of the full write-up (added post-final)
-- `BOM.md` — bill of materials (final vendor links and costs pending)
+| Folder | What it holds | Use it to |
+| --- | --- | --- |
+| [`cad/solidcraft/`](cad/solidcraft/) | Editable SolidCraft files for every printed part and the assembly, with STEP, STL and 3MF exports | Change the design |
+| [`cad/fusion/`](cad/fusion/) | The original Fusion design and its STEP files | Work from the original |
+| [`cad/corner-posts/`](cad/corner-posts/) | The script that made the corner posts, and its STEP files | Change the posts with a script |
+| [`stl/`](stl/) | One print-ready mesh per part, from the original design | Print without changes |
+| [`3mf/`](3mf/) | Bambu Studio projects with the plates, orientation and settings used on the original | Print the way the original was printed |
+| [`cutlists/`](cutlists/) | Acrylic pane and PTFE liner sizes | Order or cut sheet |
+| [`docs/`](docs/) | [Assembly guide](docs/ASSEMBLY.md), [print guide](docs/PRINTING.md), [how to modify the design](docs/MODIFYING.md) | Build it |
+| [`images/`](images/) | Views of the parts and the assembly | See how it fits together |
 
-## Status
+[`BOM.md`](BOM.md) lists every part to print or buy. [`MANIFEST.md`](MANIFEST.md) gives the revision of each file and what was checked.
 
-Several items are still open: revised cage base/top bracket exports, the corner-post fit test, the exhaust cowl, and the final consolidated BOM. See `BOM.md` and the full guide for current status.
+## Build it in five steps
+
+1. Read [Safety](#safety) and [Still open](#still-open) below.
+2. Buy the hardware in [`BOM.md`](BOM.md), and measure your acrylic with calipers before you cut it.
+3. Print the parts with [`docs/PRINTING.md`](docs/PRINTING.md).
+4. Cut the panes and the liner with [`cutlists/acrylic-cutlist.md`](cutlists/acrylic-cutlist.md).
+5. Put it together with [`docs/ASSEMBLY.md`](docs/ASSEMBLY.md).
+
+## At a glance
+
+| | |
+| --- | --- |
+| Capacity | 12 NMR tubes, 5 mm outside diameter, 8 in (203 mm) long |
+| Tube ring | 38 mm across, centered on the light source |
+| Footprint | 190 x 190 mm, 225 mm tall with the vent cap. Full-length tubes stick up about 65 mm through the opening in the cap |
+| Cooling | One 120 mm fan under the chamber |
+| Printer used | Bambu Lab P1S, 0.4 mm nozzle, PCTG |
+| Largest parts | 190 x 190 mm (cage base and vent cap) and 213 mm long (corner dowels, which can lie diagonally) |
+
+## The parts
+
+These are the original parts in Autodesk Fusion. The assembly views show the design's 1/4 in panes, which need no corner posts. [Every build step in SolidCraft](images/solidcraft/all_build_steps.jpg) and a [side by side of the two](images/comparison/side_by_side.jpg) are in `images/`.
+
+| Chamber body v3 | Chamber lid v3 | Clamp collar v4 |
+| --- | --- | --- |
+| ![Chamber body v3](images/fusion/part-01-chamber-body-v3.jpg) | ![Chamber lid v3](images/fusion/part-02-chamber-lid-v3.jpg) | ![Clamp collar v4](images/fusion/part-03-clamp-collar-v4.jpg) |
+
+| Tube plug | Fan cone v3 | Cage base v8, top |
+| --- | --- | --- |
+| ![Tube plug](images/fusion/part-04-tube-plug.jpg) | ![Fan cone v3](images/fusion/part-05-fan-cone-v3.jpg) | ![Cage base v8, top](images/fusion/part-06-cage-base-v8-top.jpg) |
+
+| Cage base v8, underside | Corner dowel v2 | Top bracket v5 |
+| --- | --- | --- |
+| ![Cage base v8, underside](images/fusion/part-06-cage-base-v8-underside.jpg) | ![Corner dowel v2](images/fusion/part-07-corner-dowel-v2.jpg) | ![Top bracket v5](images/fusion/part-08-top-bracket-v5.jpg) |
+
+| Vent cap v2 | Assembly, vent cap off | Assembly, panes hidden |
+| --- | --- | --- |
+| ![Vent cap v2](images/fusion/part-09-vent-cap-v2.jpg) | ![Assembly, vent cap off](images/fusion/assembly-1-without-vent-cap.jpg) | ![Assembly, panes hidden](images/fusion/assembly-2-panes-hidden.jpg) |
+
+The four corner posts:
+
+![Where each corner post goes](images/corner_posts_v2_labels.png)
+
+## Safety
+
+- UV light can injure eyes and skin quickly, and you may not notice at the time. Switch the light source off before you open the cage or lift the lid.
+- Don't rely on the amber cage as your only protection until you have checked it against your own lamp. Ask the sheet's maker for a transmission curve that covers the lamp's wavelength, or measure it.
+- The vent cap has an open center, so it doesn't block all the light. Never look down into it while the light is on, and shield the opening if people work above or beside it.
+- Close every unused tube position with a plug, and keep the vent cap on while the light is running.
+- Run the fan whenever the light is on.
+- Follow your lab's rules for UV sources, for mains wiring and for running reactions unattended.
+
+## Still open
+
+These points aren't settled, so check them before you build or publish a result that rests on them.
+
+- **Light source:** the wavelength, maker and model still need to be added.
+- **Amber acrylic:** the 530 nm cutoff for #2422 comes from the project's notes, with no datasheet behind it yet.
+- **Liner:** one 2 mm sheet or two 1 mm layers. Sizes for both are in the cut list.
+- **SolidCraft files:** they match the original within 0.1 mm, but nothing printed from them has been tested. The STL files in `stl/` come from the original design.
+- **Front corner posts:** the thinner leg (3.72 mm) hasn't been tried against a real pane yet. The 3.85 mm leg has, on a test coupon.
+
+## Author
+
+Neil Reiher
+
+## Design tools
+
+Autodesk Fusion, SolidCraft and AI software.
 
 ## License
 
-Hardware design files (`cad/`, `stl/`, `3mf/`, `cutlists/`) are licensed under [CERN-OHL-P-2.0](LICENSE). Documentation and images (this README, `docs/`, `images/`) are licensed under [CC-BY-4.0](LICENSE-CC-BY).
+No license has been chosen yet. Until one is added here, please don't reuse or redistribute these files.

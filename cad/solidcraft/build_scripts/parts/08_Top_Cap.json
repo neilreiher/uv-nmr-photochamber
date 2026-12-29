@@ -1,0 +1,336 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cap_w",
+    "expression": "190 mm",
+    "comment": "outside"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "skirt_t",
+    "expression": "3 mm",
+    "comment": "skirt wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_skirt",
+    "expression": "208 mm",
+    "comment": "bottom of the skirt"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_deck",
+    "expression": "222 mm",
+    "comment": "underside of the deck"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_cap",
+    "expression": "225 mm",
+    "comment": "top"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "z_throat",
+    "expression": "192 mm",
+    "comment": "bottom of the funnel"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "funnel_t",
+    "expression": "3 mm",
+    "comment": "funnel wall"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "funnel_r0",
+    "expression": "30 mm",
+    "comment": "funnel radius at the throat"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "funnel_r1",
+    "expression": "34 mm",
+    "comment": "at 1/4 height"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "funnel_r2",
+    "expression": "38.7 mm",
+    "comment": "at 1/2 height"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "funnel_r3",
+    "expression": "44 mm",
+    "comment": "at 3/4 height"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "funnel_r4",
+    "expression": "50 mm",
+    "comment": "at the deck"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Cap outline",
+    "offset": "z_skirt"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "-cap_w/2",
+     "-cap_w/2"
+    ],
+    "p1": [
+     "cap_w/2",
+     "cap_w/2"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_cap - z_skirt",
+    "sketch": "Cap outline",
+    "name": "Cap block",
+    "operation": "new",
+    "body_name": "Top cap"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Hollow sketch",
+    "offset": "z_skirt"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "-(cap_w - 2*skirt_t)/2",
+     "-(cap_w - 2*skirt_t)/2"
+    ],
+    "p1": [
+     "(cap_w - 2*skirt_t)/2",
+     "(cap_w - 2*skirt_t)/2"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "z_deck - z_skirt",
+    "sketch": "Hollow sketch",
+    "name": "Hollow",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Funnel outside"
+   }
+  },
+  {
+   "command": "sketch.spline.fit_point",
+   "params": {
+    "points": [
+     [
+      "funnel_r0 + funnel_t",
+      "-(z_throat + (z_deck - z_throat)*0/4)"
+     ],
+     [
+      "funnel_r1 + funnel_t",
+      "-(z_throat + (z_deck - z_throat)*1/4)"
+     ],
+     [
+      "funnel_r2 + funnel_t",
+      "-(z_throat + (z_deck - z_throat)*2/4)"
+     ],
+     [
+      "funnel_r3 + funnel_t",
+      "-(z_throat + (z_deck - z_throat)*3/4)"
+     ],
+     [
+      "funnel_r4 + funnel_t",
+      "-(z_throat + (z_deck - z_throat)*4/4)"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "funnel_r4 + funnel_t",
+      "-(z_throat + (z_deck - z_throat)*4/4)"
+     ],
+     [
+      "funnel_r4 + funnel_t",
+      "-(z_deck + 1 mm)"
+     ],
+     [
+      0,
+      "-(z_deck + 1 mm)"
+     ],
+     [
+      0,
+      "-(z_throat + (z_deck - z_throat)*0/4)"
+     ],
+     [
+      "funnel_r0 + funnel_t",
+      "-(z_throat + (z_deck - z_throat)*0/4)"
+     ]
+    ],
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Z",
+    "sketch": "Funnel outside",
+    "name": "Funnel body",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Funnel inside"
+   }
+  },
+  {
+   "command": "sketch.spline.fit_point",
+   "params": {
+    "points": [
+     [
+      "funnel_r0",
+      "-(z_throat + (z_deck - z_throat)*0/4)"
+     ],
+     [
+      "funnel_r1",
+      "-(z_throat + (z_deck - z_throat)*1/4)"
+     ],
+     [
+      "funnel_r2",
+      "-(z_throat + (z_deck - z_throat)*2/4)"
+     ],
+     [
+      "funnel_r3",
+      "-(z_throat + (z_deck - z_throat)*3/4)"
+     ],
+     [
+      "funnel_r4",
+      "-(z_throat + (z_deck - z_throat)*4/4)"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      "funnel_r4",
+      "-(z_throat + (z_deck - z_throat)*4/4)"
+     ],
+     [
+      "funnel_r4",
+      "-z_cap"
+     ],
+     [
+      0,
+      "-z_cap"
+     ],
+     [
+      0,
+      "-(z_throat + (z_deck - z_throat)*0/4)"
+     ],
+     [
+      "funnel_r0",
+      "-(z_throat + (z_deck - z_throat)*0/4)"
+     ]
+    ],
+    "infer": false
+   }
+  },
+  {
+   "command": "sketch.finish"
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Z",
+    "sketch": "Funnel inside",
+    "name": "Funnel opening",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Top cap"
+    ],
+    "color": "#cfcfcb",
+    "name": "Photochamber top cap"
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Top cap",
+    "point": [
+     -80,
+     0,
+     225
+    ]
+   }
+  }
+ ]
+}

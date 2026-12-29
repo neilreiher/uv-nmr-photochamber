@@ -1,0 +1,988 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "chamber_z",
+    "expression": "86.3 mm",
+    "comment": "height of the chamber floor in the cage"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cone_z",
+    "expression": "47 mm",
+    "comment": "top of the fan, where the cone sits"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pane_z",
+    "expression": "17.5 mm",
+    "comment": "bottom of the pane groove"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pane_t",
+    "expression": "2.88 mm",
+    "comment": "acrylic thickness, measured"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bracket_z",
+    "expression": "205 mm",
+    "comment": "underside of the top bracket"
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "09_Cage_Base.sc",
+    "name": "Cage base",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "04_Fan_Cone.sc",
+    "name": "Fan cone",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     "cone_z"
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "05_Chamber_Body.sc",
+    "name": "Chamber body",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "06_Chamber_Lid.sc",
+    "name": "Chamber lid",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "03_Clamp_Collar.sc",
+    "name": "Clamp collar",
+    "matrix": [
+     0.25881904510252074,
+     0.9659258262890683,
+     0,
+     0,
+     -0.9659258262890683,
+     0.25881904510252074,
+     0,
+     0,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "07_Top_Bracket.sc",
+    "name": "Top bracket",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     "bracket_z"
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "08_Top_Cap.sc",
+    "name": "Top cap",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "02_Corner_Dowel.sc",
+    "name": "Corner dowel",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     74,
+     0.0,
+     1.0,
+     0,
+     74,
+     0,
+     0,
+     1,
+     7
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "02_Corner_Dowel.sc",
+    "name": "Corner dowel",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     74,
+     0.0,
+     1.0,
+     0,
+     -74,
+     0,
+     0,
+     1,
+     7
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "02_Corner_Dowel.sc",
+    "name": "Corner dowel",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     -74,
+     0.0,
+     1.0,
+     0,
+     74,
+     0,
+     0,
+     1,
+     7
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "02_Corner_Dowel.sc",
+    "name": "Corner dowel",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     -74,
+     0.0,
+     1.0,
+     0,
+     -74,
+     0,
+     0,
+     1,
+     7
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     19.0,
+     0.0,
+     1.0,
+     0,
+     0.0,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     16.454482671904337,
+     0.0,
+     1.0,
+     0,
+     9.499999999999998,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     9.500000000000002,
+     0.0,
+     1.0,
+     0,
+     16.454482671904334,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     1.1634144591899855e-15,
+     0.0,
+     1.0,
+     0,
+     19.0,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     -9.499999999999996,
+     0.0,
+     1.0,
+     0,
+     16.454482671904337,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     -16.454482671904337,
+     0.0,
+     1.0,
+     0,
+     9.499999999999998,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     -19.0,
+     0.0,
+     1.0,
+     0,
+     2.326828918379971e-15,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     -16.454482671904334,
+     0.0,
+     1.0,
+     0,
+     -9.500000000000002,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     -9.500000000000009,
+     0.0,
+     1.0,
+     0,
+     -16.45448267190433,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     -3.4902433775699565e-15,
+     0.0,
+     1.0,
+     0,
+     -19.0,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     9.500000000000002,
+     0.0,
+     1.0,
+     0,
+     -16.454482671904334,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "01_Tube_Plug.sc",
+    "name": "Tube plug",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     16.45448267190433,
+     0.0,
+     1.0,
+     0,
+     -9.500000000000009,
+     0,
+     0,
+     1,
+     "chamber_z"
+    ],
+    "reuse": true
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "10_Corner_Post_Front_Left.sc",
+    "name": "Corner post front left",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     "pane_z"
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "11_Corner_Post_Front_Right.sc",
+    "name": "Corner post front right",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     "pane_z"
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "12_Corner_Post_Back_Left.sc",
+    "name": "Corner post back left",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     "pane_z"
+    ]
+   }
+  },
+  {
+   "command": "component.insert_design",
+   "params": {
+    "path": "13_Corner_Post_Back_Right.sc",
+    "name": "Corner post back right",
+    "matrix": [
+     1.0,
+     -0.0,
+     0,
+     0,
+     0.0,
+     1.0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     "pane_z"
+    ]
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Pane back (stand-in)"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "pane_z",
+    "name": "Pane back (stand-in) outline"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "-82.5 mm - pane_t",
+     "-85.38 mm"
+    ],
+    "p1": [
+     "-82.5 mm",
+     "85.38 mm"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Pane back (stand-in) outline",
+    "distance": "194 mm",
+    "operation": "new",
+    "name": "Pane back (stand-in)",
+    "body_name": "Pane back (stand-in)"
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": 0
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Pane left (stand-in)"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "pane_z",
+    "name": "Pane left (stand-in) outline"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "-82.5 mm",
+     "-82.5 mm - pane_t"
+    ],
+    "p1": [
+     "85.38 mm",
+     "-82.5 mm"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Pane left (stand-in) outline",
+    "distance": "194 mm",
+    "operation": "new",
+    "name": "Pane left (stand-in)",
+    "body_name": "Pane left (stand-in)"
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": 0
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Pane right (stand-in)"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "pane_z",
+    "name": "Pane right (stand-in) outline"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "-82.5 mm",
+     "82.5 mm"
+    ],
+    "p1": [
+     "85.38 mm",
+     "82.5 mm + pane_t"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Pane right (stand-in) outline",
+    "distance": "194 mm",
+    "operation": "new",
+    "name": "Pane right (stand-in)",
+    "body_name": "Pane right (stand-in)"
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": 0
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Door (stand-in)"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "pane_z",
+    "name": "Door (stand-in) outline"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     "82.5 mm",
+     "-82 mm"
+    ],
+    "p1": [
+     "82.5 mm + pane_t",
+     "82 mm"
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Door (stand-in) outline",
+    "distance": "194 mm",
+    "operation": "new",
+    "name": "Door (stand-in)",
+    "body_name": "Door (stand-in)"
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": 0
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "Fan 120 (stand-in)"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "22 mm",
+    "name": "Fan outline"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     -60,
+     -60
+    ],
+    "p1": [
+     60,
+     60
+    ]
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": 112
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Fan outline",
+    "distance": "25 mm",
+    "operation": "new",
+    "name": "Fan 120 (stand-in)",
+    "body_name": "Fan 120 (stand-in)"
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": 0
+   }
+  },
+  {
+   "command": "component.create",
+   "params": {
+    "name": "PTFE liner (stand-in)"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "offset": "chamber_z + 0.5 mm",
+    "name": "Liner outline"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": 51.7
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": 47.7
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "sketch": "Liner outline",
+    "distance": "73 mm",
+    "operation": "new",
+    "name": "PTFE liner (stand-in)",
+    "body_name": "PTFE liner (stand-in)"
+   }
+  },
+  {
+   "command": "component.activate",
+   "params": {
+    "component": 0
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Pane back (stand-in)"
+    ],
+    "color": "#e08a1e",
+    "opacity": 0.35,
+    "name": "Amber acrylic"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Pane left (stand-in)"
+    ],
+    "color": "#e08a1e",
+    "opacity": 0.35,
+    "name": "Amber acrylic"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Pane right (stand-in)"
+    ],
+    "color": "#e08a1e",
+    "opacity": 0.35,
+    "name": "Amber acrylic"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Door (stand-in)"
+    ],
+    "color": "#e08a1e",
+    "opacity": 0.35,
+    "name": "Amber acrylic"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Fan 120 (stand-in)"
+    ],
+    "color": "#3a3d42",
+    "name": "Fan"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "PTFE liner (stand-in)"
+    ],
+    "color": "#ffffff",
+    "name": "PTFE"
+   }
+  }
+ ]
+}

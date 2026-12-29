@@ -1,5 +1,7 @@
-# CAD Files
+# CAD files
 
-**[PENDING]** CAD source files are not yet uploaded to this repo.
+- [`solidcraft/`](solidcraft/): the main editable set, with full history and named sizes.
+- [`fusion/`](fusion/): the original Autodesk Fusion design (version 47) and STEP files of each part and the assembly.
+- [`corner-posts/`](corner-posts/): the script that made the four corner posts, and their STEP files.
 
-This folder will hold the Fusion 360 archive (`.f3d`) and STEP exports for the full assembly. The design was built largely with AI-assisted CAD (see the guide's Section 7); the source files will be added once the corner-post redesign and exhaust cowl are finalized.
+[How to modify the design](../docs/MODIFYING.md) says which one to open.
