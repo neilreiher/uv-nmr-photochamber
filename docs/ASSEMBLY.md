@@ -36,23 +36,25 @@ Skip the screws if you use wooden dowels.
 
 ## 4. Wire the fan
 
-The fan is powered through a cable that ends in a DC barrel socket. The two joints sit under the base, in the space between the fan ring and the outer wall. Do this now, while the base is easy to turn over, and keep the power supply unplugged except for the test in item 3.
+The fan runs from a 12 V DC power adapter, through a short cable joined to its two leads. Connectors and adapters differ from one builder to the next. The pictures show this build's cable, which ends in a DC barrel socket. Choose an adapter that meets [the requirements in the parts list](../BOM.md#what-the-power-adapter-must-meet).
+
+The two joints sit under the base, in the space between the fan ring and the outer wall. Do this now, while the base is easy to turn over, and keep the adapter unplugged except for the test in item 3.
 
 1. Cut the small 2-pin plug off the fan's leads. Strip about 15 mm from both leads.
 2. Trim the cable's outer jacket back, and strip about 15 mm from its two wires.
-3. Find the cable's positive wire. Plug the power supply into the socket, keep the bare ends apart, and test them with a multimeter. Then unplug the supply again. Cable colors vary, so don't rely on them.
+3. Find the cable's positive wire. Connect the adapter to the cable, keep the bare ends apart, and test them with a multimeter. The reading should be about 12 V DC. Then unplug the adapter again. Cable colors vary, so don't rely on them.
 4. Slide the heat-shrink sleeves on before you join anything: a narrow one on each of the fan's leads, and the wide one over both leads.
 5. Join the fan's red lead to the cable's positive wire, and the black lead to the negative wire. Cross each pair of bare ends, then wrap each end tightly around the other wire, so the joint stays slim and in line.
-6. Slide a narrow sleeve over each joint and shrink it, so that no bare wire shows. Then shrink the wide sleeve over both.
+6. Slide a narrow sleeve over each joint and shrink it, so that no bare wire shows. This build has one on each wire, so that the two joints can't short together. Then shrink the wide sleeve over both.
 7. Lead the cable out under one of the arches in the base's outer wall.
 
 In this build the red lead went to the cable's white wire, and the black lead to its black wire.
 
 **Check before you connect power:**
 
-- **Voltage:** the fan in the parts list needs 12 V DC. If you use another fan, match the power supply to its label.
+- **Voltage:** the fan in the parts list needs 12 V DC. If you use another fan, match the adapter to its label.
 - **Polarity:** the fan's red lead goes to the wire that tested positive.
-- **Shorts:** with the supply unplugged, make sure that the two joints can't touch each other.
+- **Shorts:** with the adapter unplugged, make sure that the two joints can't touch each other.
 
 ![Wiring diagram: the fan's red and black leads joined to the cable, with a sleeve on each joint and one over both](../images/wiring/fan-wiring.svg)
 

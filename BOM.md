@@ -42,10 +42,27 @@ Sizes are in mm. "Thin acrylic" means 1/8 in sheet, 2.88 mm as measured. "Thick 
 | Item | Qty | Notes |
 | --- | ---: | --- |
 | Wathai DC fan, 120 x 120 x 25, 12 V, 0.45 A, two wires | 1 | 105 x 105 mounting holes, 4.3 across. The listing gives no model number |
-| Two-wire cable with a DC barrel socket (female) | 1 | 2 x 18 AWG in a round jacket. The socket takes a 5.5 outside plug. Its center pin hasn't been measured, so match it to your power supply's plug: 2.1 and 2.5 are the common sizes |
-| Heat-shrink sleeve, narrow | 2 | One over each joint |
+| Two-wire cable with a connector that fits your power adapter | 1 | Your choice. This build used a 2 x 18 AWG cable with a female DC barrel socket for a 5.5 outside plug |
+| Heat-shrink sleeve, narrow | 2 | One on each wire, over its joint, so that the two joints can't short together |
 | Heat-shrink sleeve, wide | 1 | Over both joints together |
-| 12 V DC power supply with a matching plug | 1 | At least 0.45 A. For another fan, match the voltage and current on its label |
+| Power adapter, 12 V DC | 1 | Your choice, as long as it meets the requirements below |
+
+### What the power adapter must meet
+
+Connectors and adapters differ from one builder to the next, so no model is named here. Any adapter for this fan has to meet all of these:
+
+| Requirement | Value | Why |
+| --- | --- | --- |
+| Output voltage | 12 V, regulated | A higher voltage can damage the fan. An unregulated adapter can put out more than its label says when the load is small |
+| Output type | DC, not AC | The fan is a DC fan. Some wall adapters put out AC |
+| Current rating | 0.45 A or more. 1 A leaves some room | A higher rating is fine, because the fan draws only what it needs. An adapter with a lower rating can overheat |
+| Polarity | Positive to the fan's red lead, negative to its black lead | Reversed wires can damage the fan. Check with a multimeter, not by the cable's colors |
+| Plug | Fits your connector | Barrel plugs that are 5.5 outside come with a 2.1 or a 2.5 center hole, and they look alike |
+| Safety mark | Listed by a recognized test lab, such as UL or ETL in the US | It plugs into mains power |
+
+If you use another fan, take the voltage and the minimum current from its label.
+
+### The fan's figures
 
 The seller's listing gives these figures for the fan. They weren't measured for this project:
 
