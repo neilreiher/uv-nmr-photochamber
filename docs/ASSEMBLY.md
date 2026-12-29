@@ -38,7 +38,7 @@ Skip the screws if you use wooden dowels.
 
 The fan is powered through a cable that ends in a DC barrel socket. The two joints sit under the base, in the space between the fan ring and the outer wall. Do this now, while the base is easy to turn over, and keep the power supply unplugged except for the test in item 3.
 
-1. If the fan's leads end in a plug, cut it off. Strip about 15 mm from both leads.
+1. Cut the small 2-pin plug off the fan's leads. Strip about 15 mm from both leads.
 2. Trim the cable's outer jacket back, and strip about 15 mm from its two wires.
 3. Find the cable's positive wire. Plug the power supply into the socket, keep the bare ends apart, and test them with a multimeter. Then unplug the supply again. Cable colors vary, so don't rely on them.
 4. Slide the heat-shrink sleeves on before you join anything: a narrow one on each of the fan's leads, and the wide one over both leads.
@@ -50,7 +50,7 @@ In this build the red lead went to the cable's white wire, and the black lead to
 
 **Check before you connect power:**
 
-- **Voltage:** the power supply's voltage has to match the fan's label.
+- **Voltage:** the fan in the parts list needs 12 V DC. If you use another fan, match the power supply to its label.
 - **Polarity:** the fan's red lead goes to the wire that tested positive.
 - **Shorts:** with the supply unplugged, make sure that the two joints can't touch each other.
 

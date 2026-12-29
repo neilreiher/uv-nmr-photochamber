@@ -26,7 +26,7 @@ Sizes are in mm. "Thin acrylic" means 1/8 in sheet, 2.88 mm as measured. "Thick 
 | M4 x 40 pan-head screw | 4 | Fan screws: through the fan cone, the fan and the base |
 | M4 hex nut | 4 | Fan nuts: pockets on the underside of the base |
 
-- Buy the four M4 x 40 screws and nuts separately from the fan. They hold the cone, the fan and the base together, so the short screws often packed with a fan don't reach.
+- Plan to buy the four M4 x 40 screws and nuts separately from the fan. The fan's listing shows four screws and nuts but gives no size, so measure any that come with yours. They have to be M4 x 40 to hold the cone, the fan and the base together.
 - The M3 x 12 reaches the full 8.0 depth of the dowel's pocket. If it bottoms out before it clamps, use M3 x 10, which still passes through the whole insert.
 - The dowels can also be 1/2 in square hardwood cut to 213. Wooden dowels take no insert or screw.
 
@@ -41,11 +41,19 @@ Sizes are in mm. "Thin acrylic" means 1/8 in sheet, 2.88 mm as measured. "Thick 
 
 | Item | Qty | Notes |
 | --- | ---: | --- |
-| 120 mm DC fan, 25 thick, two wires | 1 | 105 x 105 mounting holes. Maker, model and voltage to be added |
+| Wathai DC fan, 120 x 120 x 25, 12 V, 0.45 A, two wires | 1 | 105 x 105 mounting holes, 4.3 across. The listing gives no model number |
 | Two-wire cable with a DC barrel socket (female) | 1 | 2 x 18 AWG in a round jacket. The socket takes a 5.5 outside plug. Its center pin hasn't been measured, so match it to your power supply's plug: 2.1 and 2.5 are the common sizes |
 | Heat-shrink sleeve, narrow | 2 | One over each joint |
 | Heat-shrink sleeve, wide | 1 | Over both joints together |
-| DC power supply with a matching plug | 1 | Same voltage as the fan's label, and at least the fan's current |
+| 12 V DC power supply with a matching plug | 1 | At least 0.45 A. For another fan, match the voltage and current on its label |
+
+The seller's listing gives these figures for the fan. They weren't measured for this project:
+
+| Speed | Airflow | Static pressure | Noise | Bearing | Leads |
+| --- | --- | --- | --- | --- | --- |
+| 3000 rpm | 92 CFM | 0.27 inH2O | 37 dBA | Sleeve | 20 cm, red positive and black negative, with a 2-pin XH2.54 plug |
+
+The listing also shows a wire finger guard. It isn't in the design files and isn't used in this build.
 
 The four M4 x 40 fan screws and their nuts are under [Fasteners](#fasteners). The [assembly guide](docs/ASSEMBLY.md#4-wire-the-fan) shows the wiring.
 
