@@ -6,13 +6,13 @@ A 3D-printed benchtop chamber that holds twelve standard 5 mm NMR tubes at the s
 
 *The cage with thin acrylic panes and the four corner posts (blue). The light source, the tubes and the hardware aren't shown.*
 
-The design is meant to be changed. The SolidCraft files in [`cad/solidcraft/`](cad/solidcraft/) are the main editable set: every part has its full history and named sizes, and SolidCraft is a free program for Mac, Windows and Linux. The original Autodesk Fusion design and STEP files for any other CAD program are here too. [How to modify the design](docs/MODIFYING.md) says which file to open.
+The design is meant to be changed. The [SolidCraft](https://solidcraft.io) files in [`cad/solidcraft/`](cad/solidcraft/) are the main editable set: every part has its full history and named sizes, and SolidCraft is a free program for Mac, Windows and Linux. [New to SolidCraft?](docs/MODIFYING.md#solidcraft-the-main-editable-set) The original Autodesk Fusion design and STEP files for any other CAD program are here too. [How to modify the design](docs/MODIFYING.md) says which file to open.
 
 ## What's in this repository
 
 | Folder | What it holds | Use it to |
 | --- | --- | --- |
-| [`cad/solidcraft/`](cad/solidcraft/) | Editable SolidCraft files for every printed part and the assembly, with STEP, STL and 3MF exports | Change the design |
+| [`cad/solidcraft/`](cad/solidcraft/) | Editable [SolidCraft](https://solidcraft.io) files for every printed part and the assembly, with STEP, STL and 3MF exports | Change the design |
 | [`cad/fusion/`](cad/fusion/) | The original Fusion design and its STEP files | Work from the original |
 | [`cad/corner-posts/`](cad/corner-posts/) | The script that made the corner posts, and its STEP files | Change the posts with a script |
 | [`stl/`](stl/) | One print-ready mesh per part, from the original design, plus test coupons and corner posts in other sizes | Print without changes |
@@ -44,7 +44,7 @@ The design is meant to be changed. The SolidCraft files in [`cad/solidcraft/`](c
 
 ## The parts
 
-These are the original parts in Autodesk Fusion. The assembly views show the design's 1/4 in panes, which need no corner posts. [Every build step in SolidCraft](images/solidcraft/all_build_steps.jpg) and a [side by side of the two](images/comparison/side_by_side.jpg) are in `images/`.
+These are the original parts in Autodesk Fusion. The assembly views show the design's 1/4 in panes, which need no corner posts. [Every build step](images/solidcraft/all_build_steps.jpg) in [SolidCraft](https://solidcraft.io) and a [side by side of the two](images/comparison/side_by_side.jpg) are in `images/`.
 
 | Chamber body v3 | Chamber lid v3 | Clamp collar v4 |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ These points aren't settled, so check them before you build or publish a result 
 - **Light source:** the wavelength, maker and model still need to be added.
 - **Amber acrylic:** the 530 nm cutoff for #2422 comes from the project's notes, with no datasheet behind it yet.
 - **Liner:** one 2 mm sheet or two 1 mm layers. Sizes for both are in the cut list.
-- **SolidCraft files:** they match the original within 0.1 mm, but nothing printed from them has been tested. The STL files in `stl/` come from the original design.
+- **[SolidCraft](https://solidcraft.io) files:** they match the original within 0.1 mm, but nothing printed from them has been tested. The STL files in `stl/` come from the original design.
 - **Pane and post fit:** the post size was picked with printed test coupons and a real pane. The full posts and the rounded pane sizes in the cut list haven't been tried together in the assembled cage yet.
 
 ## Author
@@ -91,7 +91,7 @@ Neil Reiher
 
 ## Design tools and AI use
 
-The design began with the author's hand sketches, shown in the [design history](docs/DESIGN_HISTORY.md). The original parts were modeled in Autodesk Fusion and rebuilt in SolidCraft. Claude (Anthropic) was used as a tool to model the parts in that software, write the scripts in `cad/`, prepare images of the design and draft this documentation, under the author's direction. The author made the design decisions, printed the parts, tested their fit and is responsible for the content.
+The design began with the author's hand sketches, shown in the [design history](docs/DESIGN_HISTORY.md). The original parts were modeled in Autodesk Fusion and rebuilt in [SolidCraft](https://solidcraft.io). Claude (Anthropic) was used as a tool to model the parts in that software, write the scripts in `cad/`, prepare images of the design and draft this documentation, under the author's direction. The author made the design decisions, printed the parts, tested their fit and is responsible for the content.
 
 ## Acknowledgments
 

@@ -1,6 +1,6 @@
 # Manifest
 
-What each file is, which revision it holds and what was checked. Prepared December 28, 2026, from version 47 of the Fusion design and the SolidCraft files that match it.
+What each file is, which revision it holds and what was checked. Prepared December 28, 2026, from version 47 of the Fusion design and the [SolidCraft](https://solidcraft.io) files that match it.
 
 ## Printed parts, original design
 
@@ -45,9 +45,9 @@ The 3MF projects for the other post sizes and for the thin coupons were made fro
 
 ## SolidCraft files, the main editable set
 
-`cad/solidcraft/` holds each part four times: `.sc` (editable), and exports in `step/`, `stl/` and `3mf/`.
+`cad/solidcraft/` holds each part four times: `.sc` (editable in [SolidCraft](https://solidcraft.io)), and exports in `step/`, `stl/` and `3mf/`.
 
-| SolidCraft file | Same part as |
+| [SolidCraft](https://solidcraft.io) file | Same part as |
 | --- | --- |
 | `00_Photochamber_Assembly` (`.sc` and STEP only) | The thin acrylic assembly: 33 solids, 190 x 190 x 225 mm |
 | `01_Tube_Plug` | `Photochamber_NMR_Plug` |
@@ -88,7 +88,7 @@ Both are the author's saved Bambu Studio projects for this build. Only an accoun
 ## Pictures
 
 - `images/fusion/`: screenshots of Autodesk Fusion with version 47 open.
-- `images/solidcraft/`: 46 screenshots of SolidCraft, one per build step, and one sheet with all of them.
+- `images/solidcraft/`: 46 screenshots of [SolidCraft](https://solidcraft.io), one per build step, and one sheet with all of them.
 - `images/comparison/`: each part in Fusion and SolidCraft, side by side.
 - `images/assembly/`: the drawings in the assembly guide, all SVG. The parts are line drawings with hidden lines removed, projected or cut from the STEP files in `cad/fusion/step/` and `cad/corner-posts/`. The screws, nuts and inserts are drawn from the sizes in `BOM.md`. The fan's blades, the tubes' caps, the wiring, the tools and the light source are simplified stand-ins.
 - `images/assembly-overview.png` and `images/assembly-exploded.png`: drawn from the assembly STEP in `cad/fusion/step/`.

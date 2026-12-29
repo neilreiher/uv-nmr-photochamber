@@ -1,6 +1,6 @@
 # Fusion and SolidCraft compared
 
-December 28, 2026. Fusion design version 47 (the STEP files exported that day) against the SolidCraft 0.76.0 files.
+December 28, 2026. Fusion design version 47 (the STEP files exported that day) against the [SolidCraft](https://solidcraft.io) 0.76.0 files.
 
 **Result:** all 9 printed parts and the 4 corner posts in SolidCraft are within 0.1 mm of the originals, apart from hairline slivers in the Fusion chamber body that were left out on purpose. The assembly has 33 pieces (27 printed, 6 stand-ins for bought parts) and no overlaps. The top cap is called the vent cap in the other guides.
 
@@ -9,7 +9,7 @@ Pictures: [side by side](../../images/comparison/side_by_side.jpg) and [every bu
 ## Size and shape
 Every overall size matches to 0.01 mm. "Largest difference" is the farthest any surface sits from the original.
 
-| Part | Overall size, mm | Fusion volume, mm3 | SolidCraft volume, mm3 | Largest difference | Where |
+| Part | Overall size, mm | Fusion volume, mm3 | [SolidCraft](https://solidcraft.io) volume, mm3 | Largest difference | Where |
 |---|---|---|---|---|---|
 | Tube plug | 9 x 9 x 24 | 660.0 | 660.0 | none | |
 | Corner dowel v2 | 12.5 x 12.5 x 213 | 33,152.0 | 33,152.0 | none | |
@@ -23,7 +23,7 @@ Every overall size matches to 0.01 mm. "Largest difference" is the farthest any 
 | Corner posts v2 (4) | 25.4 x 25.4 x 194 | same | same | none | compared with the v2 post files, since the posts were never in Fusion |
 
 ## Fits in the assembled model
-Gaps from the model's dimensions. The overlap check in SolidCraft covered all 33 pieces and found none.
+Gaps from the model's dimensions. The overlap check in [SolidCraft](https://solidcraft.io) covered all 33 pieces and found none.
 
 | Fit | Gap |
 |---|---|
@@ -38,7 +38,7 @@ Gaps from the model's dimensions. The overlap check in SolidCraft covered all 33
 
 ## How easy each one is to change
 
-| | Fusion | SolidCraft |
+| | Fusion | [SolidCraft](https://solidcraft.io) |
 |---|---|---|
 | Chamber body, lid, plug, collar, fan cone | Has a history, and the file holds 83 named sizes for this group | 7 to 21 named sizes per part |
 | Cage base v8, top bracket v5 | Finished shapes with no history, so a size can't be typed in and rebuilt | 36 and 11 named sizes, full history |
@@ -53,10 +53,10 @@ It hasn't been checked which of Fusion's 83 named sizes still drive the current 
 
 ## Notes on the shapes
 1. **The fan cone is thin where the socket meets the cone.** They join over a ring only 1 mm wide, in the original as well.
-2. **The Fusion chamber body has 12 hairline cuts** at the inner ends of the vent slots, about 0.03 mm2 each. They are too small to print, so the SolidCraft part leaves them out.
+2. **The Fusion chamber body has 12 hairline cuts** at the inner ends of the vent slots, about 0.03 mm2 each. They are too small to print, so the [SolidCraft](https://solidcraft.io) part leaves them out.
 3. **The top cap's funnel and the base's fan ring arches use free curves.** SolidCraft's curve through the same points differs by under 0.1 mm.
 4. **SolidCraft doesn't keep the print face setting when a file is opened** unless "Keep print faces" is switched on in its preferences. The 3MF files already sit the right way up for printing.
 
 ## Limits of this comparison
-- Nothing printed from the SolidCraft files has been tested.
+- Nothing printed from the [SolidCraft](https://solidcraft.io) files has been tested.
 - The panes, fan and PTFE liner in the assembly are simple stand-ins.

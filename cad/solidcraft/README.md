@@ -1,6 +1,6 @@
 # SolidCraft files
 
-The main editable set. Every part has its full history and named sizes.
+The main editable set, made in [SolidCraft](https://solidcraft.io), a free program for Windows, macOS and Linux. Every part has its full history and named sizes.
 
 - `00_Photochamber_Assembly.sc` is the assembly. It links to the 13 part files beside it, so keep them together.
 - `01` to `13` are the parts. `08_Top_Cap` is the vent cap in the other guides.
@@ -11,4 +11,4 @@ The main editable set. Every part has its full history and named sizes.
 
 Nothing printed from these files has been tested yet. For the parts as originally printed, use [`stl/`](../../stl/) at the top of the repository.
 
-To change a part, see [how to modify the design](../../docs/MODIFYING.md).
+New to SolidCraft? [How to modify the design](../../docs/MODIFYING.md#solidcraft-the-main-editable-set) says what it is, where to get it and how to change a part.

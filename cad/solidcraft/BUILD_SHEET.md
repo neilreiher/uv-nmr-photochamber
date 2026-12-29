@@ -5,7 +5,7 @@ Dimensions were read from the design files on December 28, 2026, not from printe
 Every recipe below was test-built in code (`build_scripts/reference_recipes.py`) and compared with the original print file: see "Proof".
 
 ## How the parts are built
-- One SolidCraft file per part, plus one assembly file.
+- One [SolidCraft](https://solidcraft.io) file per part, plus one assembly file.
 - Each part is made of real sketches and features, driven by named parameters.
 - Every sketch, feature and body has a plain name.
 - The scripts in `build_scripts/` hold the same steps as commands for SolidCraft's command line.

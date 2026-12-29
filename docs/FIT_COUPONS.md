@@ -49,7 +49,7 @@ Only the 3.85 size has been tested, with a coupon. The other sets were checked i
 
 ## Need a size in between?
 
-**In SolidCraft:**
+**In [SolidCraft](https://solidcraft.io)** ([what it is and where to get it](MODIFYING.md#solidcraft-the-main-editable-set)):
 
 1. Open `cad/solidcraft/10_Corner_Post_Front_Left.sc` and choose **Parameters**.
 2. Set `t_side` to your size, and `t_door` to your size less 0.13. Press **OK**.
