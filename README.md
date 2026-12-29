@@ -89,9 +89,13 @@ These points aren't settled, so check them before you build or publish a result 
 
 Neil Reiher
 
-## Design tools
+## Design tools and AI use
 
-Autodesk Fusion, SolidCraft and AI software.
+The original parts were modeled in Autodesk Fusion and rebuilt in SolidCraft. Claude (Anthropic) was used as a tool to model the parts in that software, write the scripts in `cad/`, prepare images of the design and draft this documentation, under the author's direction. The author made the design decisions, printed the parts, tested their fit and is responsible for the content.
+
+## Acknowledgments
+
+Thanks to the Pitts group in the Department of Chemistry at UC Davis for the original concept and measurements, and for testing a prototype in the lab.
 
 ## License
 
