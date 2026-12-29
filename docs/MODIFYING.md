@@ -49,10 +49,11 @@ Change one of these and the matching part has to follow.
 | Liner groove | 47.5 to 51.9 across | Chamber body, lid, liner |
 | Height between groove floors | 195 | Cage base, dowels, top bracket, panes, corner posts |
 
-## Changing the corner posts with the script
+## Changing the corner post size
 
-The four posts are also in the SolidCraft set. The script needs Python with `cadquery` and `shapely`. Change the values at the top and run `python corner_posts_v2.py`. It writes a STEP and an STL for each of the four posts.
+Print the [fit coupons](FIT_COUPONS.md) first. If one of the ready sizes from 3.55 to 4.05 fits, the posts are already in [`stl/corner-posts-by-size/`](../stl/corner-posts-by-size/) and you don't need any software.
 
-- `PANE` is your acrylic's measured thickness.
-- `T` is the leg thickness, 3.85 in this build. It was picked by printing short test pieces and sliding them in beside a real pane.
-- `DOOR_GAP` is the clearance at the removable front pane.
+For another size, [the same page](FIT_COUPONS.md#need-a-size-in-between) has the steps for SolidCraft and for the script. The script needs Python with `cadquery` and `shapely`. These are its main values:
+
+- `T` is the leg thickness, 3.85 in this build. You can give another size on the command line: `python corner_posts_v2.py 3.75`.
+- `DOOR_LESS` is how much thinner the front posts' leg along the door is, 0.13. It follows `T`, so the front pane keeps the same extra room in every size.

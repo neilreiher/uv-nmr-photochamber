@@ -34,7 +34,7 @@ Sizes are in mm. "Thin acrylic" means 1/8 in sheet, 2.88 mm as measured. "Thick 
 
 | Item | Qty | Size |
 | --- | ---: | --- |
-| Amber cast acrylic, #2422 | 4 panes | See [`cutlists/acrylic-cutlist.md`](cutlists/acrylic-cutlist.md) |
+| Amber cast acrylic, #2422 | 4 panes from one 18 x 24 in sheet | See [`cutlists/acrylic-cutlist.md`](cutlists/acrylic-cutlist.md), which also covers cutting by hand and laser cutting |
 | White virgin PTFE sheet, skived | 1 liner | 156 x 73 from one 2 mm sheet, or two 1 mm layers |
 
 ## Fan and wiring

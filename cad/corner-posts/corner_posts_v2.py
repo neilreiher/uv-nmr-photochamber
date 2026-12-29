@@ -1,10 +1,16 @@
 """UV shield corner posts v2 (labeled), NMR photochamber, thin 2.88 mm acrylic. Units: mm.
-Change a value below and re-run:  python corner_posts_v2.py   (needs cadquery and shapely)
+Needs cadquery and shapely.
+
+  python corner_posts_v2.py                    the posts of this build, 3.85, written beside this file
+  python corner_posts_v2.py 3.75               posts for the 3.75 coupon, written to the folder 3.75
+  python corner_posts_v2.py 3.75 --door 3.60   the same, with your own size for the front posts' door leg
+
 Same posts as v1, now four separate files, each with a recessed corner name and up arrow.
 
 Cage frame: +X is the front (removable door), Z is up. Seen by someone facing the door,
 their right hand is +Y. The label sits on the inside face of the leg along the side pane.
 """
+import argparse
 import os
 import cadquery as cq
 from shapely.geometry import LineString, Polygon
@@ -15,9 +21,8 @@ T        = 3.85    # leg thickness (coupon 1, one tick)
 LENGTH   = 194.0   # 195.0 groove floor to groove ceiling, less 1.0 (same as the panes)
 WALL     = 89.5    # outer groove wall, from the cage center
 GROOVE   = 7.0     # groove width, walls at 82.5 and 89.5
-PANE     = 2.88    # measured acrylic thickness
-DOOR_GAP = 0.40    # front pane clearance called for in the replication guide
-T_FRONT  = round(GROOVE - PANE - DOOR_GAP, 3)   # front posts, leg along the door = 3.72
+DOOR_LESS = 0.13   # the front posts' leg along the door is this much thinner than T, so the door slides
+T_FRONT  = round(T - DOOR_LESS, 3)   # 3.72 in this build
 CLIP     = 3.0     # clipped corners at both ends mark the relieved leg
 
 CAP      = 7.0     # letter height
@@ -101,20 +106,38 @@ def make(name):
     return p
 
 def lay(p, name):
-    """Print pose, as v1: the 3.85 leg flat on the bed, length along X, label facing up."""
+    """Print pose, as v1: the side-pane leg flat on the bed, length along X, label facing up."""
     sy = CORNERS[name][1]
     q = p.rotate((0,0,0),(1,0,0),-90*sy).rotate((0,0,0),(0,0,1),90)
     b = q.val().BoundingBox()
     return q.translate((-b.xmin,-b.ymin,-b.zmin))
 
+def set_size(t, door=None):
+    """Use another leg thickness, such as the size of the coupon that fitted."""
+    global T, T_FRONT
+    T = t
+    T_FRONT = round(t - DOOR_LESS, 3) if door is None else door
+
 if __name__ == "__main__":
-    here = os.path.dirname(os.path.abspath(__file__))
+    a = argparse.ArgumentParser(description="Write the four corner posts as STEP and STL.")
+    a.add_argument("size", nargs="?", type=float, help="leg thickness in mm, the number of the coupon that fitted")
+    a.add_argument("--door", type=float, help="front posts, leg along the door (default: size less %.2f)" % DOOR_LESS)
+    a = a.parse_args()
+    out, tag = os.path.dirname(os.path.abspath(__file__)), ""
+    if a.size is not None or a.door is not None:
+        set_size(a.size if a.size is not None else T, a.door)
+        for v in (T, T_FRONT):
+            if not 2.0 <= v < GROOVE:
+                raise SystemExit("A leg of %.2f mm doesn't make sense in a %.1f mm groove." % (v, GROOVE))
+        tag = "_%.2f" % T
+        out = os.path.join(out, "%.2f" % T)
+        os.makedirs(out, exist_ok=True)
     for n in CORNERS:
-        p = make(n); f = os.path.join(here, "UVShield_CornerPost_%s_v2" % n)
+        p = make(n); f = os.path.join(out, "UVShield_CornerPost_%s_v2%s" % (n, tag))
         cq.exporters.export(p.translate((0,0,0)), f + ".step")
         q = lay(p, n)
         cq.exporters.export(q, f + ".stl", tolerance=0.01, angularTolerance=0.1)
         bb = q.val().BoundingBox()
         print(n, "bbox %.2f x %.2f x %.2f" % (bb.xlen, bb.ylen, bb.zlen), "volume %.1f" % p.val().Volume(),
               "solids", p.solids().size(), "valid", p.val().isValid())
-    print("relieved leg", T_FRONT)
+    print("leg along the side pane", T, "| front posts, leg along the door", T_FRONT)

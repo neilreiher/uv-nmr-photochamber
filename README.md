@@ -15,10 +15,10 @@ The design is meant to be changed. The SolidCraft files in [`cad/solidcraft/`](c
 | [`cad/solidcraft/`](cad/solidcraft/) | Editable SolidCraft files for every printed part and the assembly, with STEP, STL and 3MF exports | Change the design |
 | [`cad/fusion/`](cad/fusion/) | The original Fusion design and its STEP files | Work from the original |
 | [`cad/corner-posts/`](cad/corner-posts/) | The script that made the corner posts, and its STEP files | Change the posts with a script |
-| [`stl/`](stl/) | One print-ready mesh per part, from the original design | Print without changes |
-| [`3mf/`](3mf/) | Bambu Studio projects with the plates, orientation and settings used on the original | Print the way the original was printed |
-| [`cutlists/`](cutlists/) | Acrylic pane and PTFE liner sizes | Order or cut sheet |
-| [`docs/`](docs/) | [Assembly guide](docs/ASSEMBLY.md), [print guide](docs/PRINTING.md), [how to modify the design](docs/MODIFYING.md), [design history](docs/DESIGN_HISTORY.md) | Build it, and see how the design started |
+| [`stl/`](stl/) | One print-ready mesh per part, from the original design, plus test coupons and corner posts in other sizes | Print without changes |
+| [`3mf/`](3mf/) | The author's Bambu Studio projects with plates, orientation and settings, plus projects for the coupons and other post sizes | Print without setting up the slicer |
+| [`cutlists/`](cutlists/) | Acrylic pane and PTFE liner sizes, cutting steps and laser cutting files | Cut the sheet or have it cut |
+| [`docs/`](docs/) | [Assembly guide](docs/ASSEMBLY.md), [print guide](docs/PRINTING.md), [fit coupons](docs/FIT_COUPONS.md), [how to modify the design](docs/MODIFYING.md), [design history](docs/DESIGN_HISTORY.md) | Build it, and see how the design started |
 | [`images/`](images/) | Views of the parts and the assembly | See how it fits together |
 
 [`BOM.md`](BOM.md) lists every part to print or buy. [`MANIFEST.md`](MANIFEST.md) gives the revision of each file and what was checked.
@@ -27,7 +27,7 @@ The design is meant to be changed. The SolidCraft files in [`cad/solidcraft/`](c
 
 1. Read [Safety](#safety) and [Still open](#still-open) below.
 2. Buy the hardware in [`BOM.md`](BOM.md), and measure your acrylic with calipers before you cut it.
-3. Print the parts with [`docs/PRINTING.md`](docs/PRINTING.md).
+3. Print the parts with [`docs/PRINTING.md`](docs/PRINTING.md). Before the corner posts, print the [fit coupons](docs/FIT_COUPONS.md) to find the right size for your printer.
 4. Cut the panes and the liner with [`cutlists/acrylic-cutlist.md`](cutlists/acrylic-cutlist.md).
 5. Put it together with [`docs/ASSEMBLY.md`](docs/ASSEMBLY.md).
 
@@ -83,7 +83,7 @@ These points aren't settled, so check them before you build or publish a result 
 - **Amber acrylic:** the 530 nm cutoff for #2422 comes from the project's notes, with no datasheet behind it yet.
 - **Liner:** one 2 mm sheet or two 1 mm layers. Sizes for both are in the cut list.
 - **SolidCraft files:** they match the original within 0.1 mm, but nothing printed from them has been tested. The STL files in `stl/` come from the original design.
-- **Front corner posts:** the thinner leg (3.72 mm) hasn't been tried against a real pane yet. The 3.85 mm leg has, on a test coupon.
+- **Pane and post fit:** the post size was picked with printed test coupons and a real pane. The full posts and the rounded pane sizes in the cut list haven't been tried together in the assembled cage yet.
 
 ## Author
 

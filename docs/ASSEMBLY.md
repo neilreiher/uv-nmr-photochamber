@@ -4,7 +4,7 @@
 
 **Tools:** soldering iron with an M3 insert tip, 2.5 mm hex key, screwdriver for the M4 screws, calipers, deburring tool, wire stripper, heat gun, multimeter.
 
-**Before you start:** print the parts ([`PRINTING.md`](PRINTING.md)), and cut and deburr the panes and the liner ([cut list](../cutlists/acrylic-cutlist.md)).
+**Before you start:** print the parts ([`PRINTING.md`](PRINTING.md)), and cut and deburr the panes and the liner ([cut list](../cutlists/acrylic-cutlist.md)). If you haven't picked a corner post size yet, start with the [fit coupons](FIT_COUPONS.md).
 
 ![Exploded view of the photochamber](../images/assembly-exploded.png)
 

@@ -24,7 +24,24 @@ Each file name exists twice: as `.stl` in `stl/`, and as `.step` in `cad/fusion/
 
 **Checked for every part:** the STL is one closed body, the STEP is one valid solid, and the two agree within 0.1 mm in size and 0.5% in volume. The small differences in volume come from the flat facets of the STL.
 
-**Pending a fit check:** the two front corner posts. Their thinner leg (3.72 mm) hasn't been tried with a real pane yet. The 3.85 mm leg on all four posts was chosen from a printed test piece.
+**Corner post fit:** picked with printed test coupons and a real pane. The 3.85 mm coupon fitted and let the front pane slide out. The front posts' leg along the door is 3.72 mm, a little looser than that coupon. The full posts haven't been tried in the assembled cage yet.
+
+## Fit coupons and other post sizes
+
+| Files | What they hold | Checked |
+| --- | --- | --- |
+| `UVShield_LPost_Fit_Coupons_v2` in `stl/coupons/`, `3mf/coupons/` and `cad/corner-posts/coupons/` | Five coupons, 3.85 to 4.25 | Printed and used for this build. The STEP was rebuilt by script and matches the STL in size and volume |
+| `UVShield_LPost_Fit_Coupons_thin` in the same folders | Three coupons, 3.55 to 3.75 | One closed solid each. Not printed yet |
+| `corner-posts-by-size/` in `stl/` and `3mf/`, and `by-size/` in `cad/corner-posts/` | All four posts in 3.55, 3.65, 3.75, 3.85, 3.95 and 4.05 | Each is one valid, closed solid with the right leg thickness, and overlaps nothing in the cage with panes of 170, 167 and 164. The 3.85 set is the same as the posts above. The other sizes haven't been printed |
+
+The 3MF projects for the other post sizes and for the thin coupons were made from the saved projects by replacing the parts. They haven't been opened in Bambu Studio yet, so look at the plate before you print.
+
+## Cutting files
+
+| File | What it holds | Checked |
+| --- | --- | --- |
+| `cutlists/panes-thin-1-8in.dxf` | Four panes: 170, 167, 167 and 164 x 194 | Four closed outlines, in mm, read back at the right size |
+| `cutlists/panes-thick-1-4in.dxf` | Four panes: 178, 171, 171 and 164 x 194 | The same. This set hasn't been tried |
 
 ## SolidCraft files, the main editable set
 
@@ -52,9 +69,10 @@ Each file name exists twice: as `.stl` in `stl/`, and as `.step` in `cad/fusion/
 
 | File | What it holds | Checked |
 | --- | --- | --- |
-| `cad/fusion/step/UV_NMR_Photochamber_Assembly.step` | The thin acrylic build: 32 solids. Printed parts and fan block sit where the Fusion assembly has them. The vent cap comes from its own Fusion export. The 2.88 mm panes and the corner posts were added at their design positions. | All solids valid, 190 x 190 x 225 mm overall, no two parts overlap |
+| `cad/fusion/step/UV_NMR_Photochamber_Assembly.step` | The thin acrylic build: 32 solids. Printed parts and fan block sit where the Fusion assembly has them. The vent cap comes from its own Fusion export. The 2.88 mm panes and the corner posts were added at their design positions. The panes are close to the largest that fit. The cut list has rounded sizes. | All solids valid, 190 x 190 x 225 mm overall, no two parts overlap |
 | `cad/fusion/UV_NMR_Photochamber.f3d` | Fusion archive of version 47, with its timeline and some superseded parts | Archive reads in full. Not yet opened in a second copy of Fusion |
-| `cad/corner-posts/corner_posts_v2.py` | Script that writes the four posts | Its output matches the files here |
+| `cad/corner-posts/corner_posts_v2.py` | Script that writes the four posts, in 3.85 or a size you give it | Its output matches the files here |
+| `cad/corner-posts/fit_coupons.py` | Script that writes the coupons | Its output matches the files here |
 
 Earlier parts still inside the Fusion archive, not used in this build: corner dowel v1, front baffle v1, a post fit gauge, the post test pieces and a fan riser.
 
@@ -65,7 +83,7 @@ Earlier parts still inside the Fusion archive, not used in this build: corner do
 | `3mf/Photochamber_All_Parts_P1S_PCTG.3mf` | Four plates with every part except the corner posts | Quantities and parts match the table above |
 | `3mf/CornerPosts_v2_P1S_PCTG.3mf` | One plate with the four posts | Parts match the table above |
 
-Both come from the projects used for the original prints. Only an account number was removed.
+Both are the author's saved Bambu Studio projects for this build. Only an account number was removed.
 
 ## Pictures
 
@@ -77,3 +95,4 @@ Both come from the projects used for the original prints. Only an account number
 - `images/design-notes/`: five pages of the author's hand sketches, photographed, cropped, straightened and turned to black on white.
 - `images/wiring/`: four photos of the fan's wiring in the author's build, cropped, and one diagram.
 - `images/corner_posts_v2_labels.png`: drawn from the corner post files.
+- `images/fit/`: the coupons, drawn from their STL files, and two diagrams for the cut list and the coupon test.
