@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Neil Reiher
+# SPDX-License-Identifier: BSD-3-Clause-Clear
 """UV shield corner posts v2 (labeled), NMR photochamber, thin 2.88 mm acrylic. Units: mm.
 Needs cadquery and shapely.
 

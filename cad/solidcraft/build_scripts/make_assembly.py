@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Neil Reiher
+# SPDX-License-Identifier: BSD-3-Clause-Clear
 """Writes the SolidCraft command script for the photochamber assembly: the 13 part designs in their
 places (4 dowels, 12 plugs), plus plain stand-ins for the bought parts (fan, acrylic panes, liner).
 Usage: run next to the part .sc files:  python make_assembly.py > assembly.json

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Neil Reiher
+# SPDX-License-Identifier: BSD-3-Clause-Clear
 """Reference recipes for the NMR photochamber parts, written from the build sheet's dimensions.
 They prove the sheet is complete before anything is built in SolidCraft. Units: mm.
 Each function follows the sheet's build order. Needs cadquery.

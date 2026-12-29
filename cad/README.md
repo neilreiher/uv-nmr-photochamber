@@ -5,3 +5,5 @@
 - [`corner-posts/`](corner-posts/): the scripts that made the four corner posts and the fit coupons, and their STEP files. `by-size/` has the posts from 3.55 to 4.05.
 
 [How to modify the design](../docs/MODIFYING.md) says which one to open.
+
+The CAD files are under [CC BY 4.0](../LICENSE) and the Python scripts are under [BSD 3-Clause Clear](LICENSE-SCRIPTS). The [README](../README.md#license) has the details.

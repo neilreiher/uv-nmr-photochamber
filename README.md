@@ -99,4 +99,18 @@ Thanks to the Pitts group in the Department of Chemistry at UC Davis for the ori
 
 ## License
 
-No license has been chosen yet. Until one is added here, please don't reuse or redistribute these files.
+You can use, change, share and sell what's here, as long as you give credit.
+
+| What | License |
+| --- | --- |
+| Designs, CAD files, print files, cutting files, guides and pictures | [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0) |
+| Python scripts (`.py`) in `cad/` | [BSD 3-Clause Clear](cad/LICENSE-SCRIPTS) |
+
+To give credit, copy this line and say whether you changed anything:
+
+> UV NMR Photochamber by Neil Reiher, https://github.com/neilreiher/uv-nmr-photochamber, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+- **Patents and trademarks:** neither license gives you rights under any patent or trademark.
+- **No warranty:** the files come as they are. Check the design yourself before you build or use it.
+- **Other people's names and software:** product names, the software interfaces in the screenshots, and the settings and material data that Fusion and Bambu Studio store in their own files belong to their owners. These licenses don't cover them.
+- **Earlier commits:** the first commits, from August 2026, contain other license files. This section replaces them.

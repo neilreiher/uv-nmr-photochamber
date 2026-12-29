@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Neil Reiher
+# SPDX-License-Identifier: BSD-3-Clause-Clear
 """SolidCraft command scripts for the four labeled corner posts, modeled where they stand in the cage.
 Label outlines come from corner_posts_v2.py (the file that made the printed posts), so the letters are the same."""
 import sys, os

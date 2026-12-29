@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Neil Reiher
+# SPDX-License-Identifier: BSD-3-Clause-Clear
 """Fit coupons for the UV shield corner posts, NMR photochamber. Units: mm.
 Short pieces of the post's L profile, to try in the cage groove beside a piece of the real pane.
 

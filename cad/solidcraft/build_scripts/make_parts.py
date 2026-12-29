@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Neil Reiher
+# SPDX-License-Identifier: BSD-3-Clause-Clear
 """Writes one SolidCraft command script per photochamber part (JSON), from the build sheet.
 Every dimension is a named parameter; every sketch, feature and body has a plain name.
 Usage: python make_parts.py OUTDIR     then: solidcraft-cli run PART.json --save PART.sc --out PART.step
