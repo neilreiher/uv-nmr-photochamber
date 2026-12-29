@@ -35,9 +35,9 @@ The design is meant to be changed. The SolidCraft files in [`cad/solidcraft/`](c
 
 | | |
 | --- | --- |
-| Capacity | 12 NMR tubes, 5 mm outside diameter, 8 in (203 mm) long |
+| Capacity | 12 NMR tubes, 5 mm outside diameter, 7 in (178 mm) long |
 | Tube ring | 38 mm across, centered on the light source |
-| Footprint | 190 x 190 mm, 225 mm tall with the vent cap. Full-length tubes stick up about 65 mm through the opening in the cap |
+| Footprint | 190 x 190 mm, 225 mm tall with the vent cap. Full-length tubes stick up about 41 mm through the opening in the cap |
 | Cooling | One 120 mm fan under the chamber |
 | Printer used | Bambu Lab P1S, 0.4 mm nozzle, PCTG |
 | Largest parts | 190 x 190 mm (cage base and vent cap) and 213 mm long (corner dowels, which can lie diagonally) |

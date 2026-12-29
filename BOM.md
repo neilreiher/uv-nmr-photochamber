@@ -42,5 +42,5 @@ Sizes are in mm. "Thin acrylic" means 1/8 in sheet, 2.88 mm as measured. "Thick 
 | --- | ---: | --- |
 | UV light source | 1 | Wavelength, maker and model to be added |
 | 120 mm fan, 25 thick | 1 | 105 x 105 mounting holes |
-| NMR tubes, 5 outside, 8 in (203) long | up to 12 | Plug the positions you don't use |
+| NMR tubes, 5 outside, 7 in (178) long | up to 12 | Plug the positions you don't use |
 | PCTG filament | about 1 kg | |
