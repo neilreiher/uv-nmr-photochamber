@@ -38,7 +38,7 @@ The design is meant to be changed. The SolidCraft files in [`cad/solidcraft/`](c
 | Capacity | 12 NMR tubes, 5 mm outside diameter, 7 in (178 mm) long |
 | Tube ring | 38 mm across, centered on the light source |
 | Footprint | 190 x 190 mm, 225 mm tall with the vent cap. Full-length tubes stick up about 41 mm through the opening in the cap |
-| Cooling | One 120 mm fan under the chamber |
+| Cooling | One 120 mm DC fan under the chamber, powered through a barrel socket |
 | Printer used | Bambu Lab P1S, 0.4 mm nozzle, PCTG |
 | Largest parts | 190 x 190 mm (cage base and vent cap) and 213 mm long (corner dowels, which can lie diagonally) |
 
@@ -80,6 +80,7 @@ The four corner posts:
 These points aren't settled, so check them before you build or publish a result that rests on them.
 
 - **Light source:** the wavelength, maker and model still need to be added.
+- **Fan:** the maker, model and voltage still need to be added, along with the size of the barrel socket's center pin.
 - **Amber acrylic:** the 530 nm cutoff for #2422 comes from the project's notes, with no datasheet behind it yet.
 - **Liner:** one 2 mm sheet or two 1 mm layers. Sizes for both are in the cut list.
 - **SolidCraft files:** they match the original within 0.1 mm, but nothing printed from them has been tested. The STL files in `stl/` come from the original design.

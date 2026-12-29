@@ -23,9 +23,10 @@ Sizes are in mm. "Thin acrylic" means 1/8 in sheet, 2.88 mm as measured. "Thick 
 | --- | ---: | --- |
 | M3 brass heat-set insert, 6 long, about 4.6 outside | 5 | One in each corner dowel, one in the clamp collar |
 | M3 x 12 hex-socket screw, knurled head, 2.5 hex drive | 5 | Four hold the dowels to the base, one locks the light source |
-| M4 x 40 pan-head screw | 4 | Through the fan cone, the fan and the base |
-| M4 hex nut | 4 | Pockets on the underside of the base |
+| M4 x 40 pan-head screw | 4 | Fan screws: through the fan cone, the fan and the base |
+| M4 hex nut | 4 | Fan nuts: pockets on the underside of the base |
 
+- Buy the four M4 x 40 screws and nuts separately from the fan. They hold the cone, the fan and the base together, so the short screws often packed with a fan don't reach.
 - The M3 x 12 reaches the full 8.0 depth of the dowel's pocket. If it bottoms out before it clamps, use M3 x 10, which still passes through the whole insert.
 - The dowels can also be 1/2 in square hardwood cut to 213. Wooden dowels take no insert or screw.
 
@@ -36,11 +37,22 @@ Sizes are in mm. "Thin acrylic" means 1/8 in sheet, 2.88 mm as measured. "Thick 
 | Amber cast acrylic, #2422 | 4 panes | See [`cutlists/acrylic-cutlist.md`](cutlists/acrylic-cutlist.md) |
 | White virgin PTFE sheet, skived | 1 liner | 156 x 73 from one 2 mm sheet, or two 1 mm layers |
 
+## Fan and wiring
+
+| Item | Qty | Notes |
+| --- | ---: | --- |
+| 120 mm DC fan, 25 thick, two wires | 1 | 105 x 105 mounting holes. Maker, model and voltage to be added |
+| Two-wire cable with a DC barrel socket (female) | 1 | 2 x 18 AWG in a round jacket. The socket takes a 5.5 outside plug. Its center pin hasn't been measured, so match it to your power supply's plug: 2.1 and 2.5 are the common sizes |
+| Heat-shrink sleeve, narrow | 2 | One over each joint |
+| Heat-shrink sleeve, wide | 1 | Over both joints together |
+| DC power supply with a matching plug | 1 | Same voltage as the fan's label, and at least the fan's current |
+
+The four M4 x 40 fan screws and their nuts are under [Fasteners](#fasteners). The [assembly guide](docs/ASSEMBLY.md#4-wire-the-fan) shows the wiring.
+
 ## Other
 
 | Item | Qty | Notes |
 | --- | ---: | --- |
 | UV light source | 1 | Wavelength, maker and model to be added |
-| 120 mm fan, 25 thick | 1 | 105 x 105 mounting holes |
 | NMR tubes, 5 outside, 7 in (178) long | up to 12 | Plug the positions you don't use |
 | PCTG filament | about 1 kg | |

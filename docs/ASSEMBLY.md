@@ -2,7 +2,7 @@
 
 "Front" is the side with the removable pane. Left and right are as you see them facing the front.
 
-**Tools:** soldering iron with an M3 insert tip, 2.5 mm hex key, screwdriver for the M4 screws, calipers, deburring tool.
+**Tools:** soldering iron with an M3 insert tip, 2.5 mm hex key, screwdriver for the M4 screws, calipers, deburring tool, wire stripper, heat gun, multimeter.
 
 **Before you start:** print the parts ([`PRINTING.md`](PRINTING.md)), and cut and deburr the panes and the liner ([cut list](../cutlists/acrylic-cutlist.md)).
 
@@ -30,16 +30,48 @@ Skip the screws if you use wooden dowels.
 
 ## 3. Mount the fan and the cone
 
-1. Set the fan on the base, blowing upward, and lead its cable out through the slot at the front of the deck.
+1. Set the fan on the base, blowing upward, and lead its two wires down through the slot at the front of the deck.
 2. Set the fan cone on the fan with its flange down.
-3. Pass four M4 x 40 screws through the cone, the fan and the base into the nuts. Tighten them a little at a time, in a cross pattern.
+3. Pass the four M4 x 40 fan screws through the cone, the fan and the base into the nuts. Tighten them a little at a time, in a cross pattern.
 
-## 4. Build the chamber
+## 4. Wire the fan
+
+The fan is powered through a cable that ends in a DC barrel socket. The two joints sit under the base, in the space between the fan ring and the outer wall. Do this now, while the base is easy to turn over, and keep the power supply unplugged except for the test in item 3.
+
+1. If the fan's leads end in a plug, cut it off. Strip about 15 mm from both leads.
+2. Trim the cable's outer jacket back, and strip about 15 mm from its two wires.
+3. Find the cable's positive wire. Plug the power supply into the socket, keep the bare ends apart, and test them with a multimeter. Then unplug the supply again. Cable colors vary, so don't rely on them.
+4. Slide the heat-shrink sleeves on before you join anything: a narrow one on each of the fan's leads, and the wide one over both leads.
+5. Join the fan's red lead to the cable's positive wire, and the black lead to the negative wire. Cross each pair of bare ends, then wrap each end tightly around the other wire, so the joint stays slim and in line.
+6. Slide a narrow sleeve over each joint and shrink it, so that no bare wire shows. Then shrink the wide sleeve over both.
+7. Lead the cable out under one of the arches in the base's outer wall.
+
+In this build the red lead went to the cable's white wire, and the black lead to its black wire.
+
+**Check before you connect power:**
+
+- **Voltage:** the power supply's voltage has to match the fan's label.
+- **Polarity:** the fan's red lead goes to the wire that tested positive.
+- **Shorts:** with the supply unplugged, make sure that the two joints can't touch each other.
+
+![Wiring diagram: the fan's red and black leads joined to the cable, with a sleeve on each joint and one over both](../images/wiring/fan-wiring.svg)
+
+| The barrel socket | The cable, stripped |
+| --- | --- |
+| ![The barrel socket, seen from the end](../images/wiring/fan-1-barrel-socket.jpg) | ![The cable's two wires with the ends stripped](../images/wiring/fan-2-cable-stripped.jpg) |
+
+| A fan lead, stripped | The two joints |
+| --- | --- |
+| ![A fan lead with its end stripped](../images/wiring/fan-3-lead-stripped.jpg) | ![The two joints under the base, before the sleeves](../images/wiring/fan-4-joint.jpg) |
+
+*The last picture shows the joints from below, before any sleeve covers them.*
+
+## 5. Build the chamber
 
 1. Push the chamber body into the ring on top of the cone, vented floor down.
 2. Curl the PTFE liner and lower it into the groove in the chamber floor. The seam should close without overlapping. If it overlaps, trim it a little.
 
-## 5. Fit the lid and the light source
+## 6. Fit the lid and the light source
 
 1. Lower the lid onto the chamber. The small key under the lid drops into the notch in the chamber's rim, and the top edge of the liner enters the groove in the lid.
 2. Put the clamp collar over the center of the lid.
@@ -48,7 +80,7 @@ Skip the screws if you use wooden dowels.
 
 ![The fan, cone, chamber, lid and collar in place, with the panes hidden](../images/fusion/assembly-2-panes-hidden.jpg)
 
-## 6. Install the fixed panes
+## 7. Install the fixed panes
 
 1. Slide the back pane down into the rear groove.
 2. Slide the two side panes into the side grooves.
@@ -56,13 +88,13 @@ Skip the screws if you use wooden dowels.
 
 ![Where each corner post goes](../images/corner_posts_v2_labels.png)
 
-## 7. Close the cage
+## 8. Close the cage
 
 1. Lower the top bracket onto the dowels with its open side at the front. Guide the top edges of the back and side panes into its grooves as it goes down.
 2. Slide the front pane down through the open side of the bracket into the front groove. It should lift out by hand.
 3. Set the vent cap on top, with its funnel pointing down into the cage.
 
-## 8. Load it
+## 9. Load it
 
 1. Take off the vent cap first, because its skirt covers the top of the front pane. Then lift out the front pane.
 2. Put the tubes in through the holes in the lid. Close every empty position with a plug. Full-length tubes stick up through the opening in the vent cap.

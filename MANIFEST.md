@@ -74,4 +74,5 @@ Both come from the projects used for the original prints. Only an account number
 - `images/comparison/`: each part in Fusion and SolidCraft, side by side.
 - `images/assembly-overview.png` and `images/assembly-exploded.png`: drawn from the assembly STEP in `cad/fusion/step/`.
 - `images/parts-overview.png`: drawn from the original print files.
+- `images/wiring/`: four photos of the fan's wiring in the author's build, cropped, and one diagram.
 - `images/corner_posts_v2_labels.png`: drawn from the corner post files.
