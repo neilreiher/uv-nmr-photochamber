@@ -92,7 +92,7 @@ Neil Reiher
 
 ## Design tools and AI use
 
-The original parts were modeled in Autodesk Fusion and rebuilt in SolidCraft. Claude (Anthropic) was used as a tool to model the parts in that software, write the scripts in `cad/`, prepare images of the design and draft this documentation, under the author's direction. The author made the design decisions, printed the parts, tested their fit and is responsible for the content.
+The design began with the author's hand sketches, shown in the [design history](docs/DESIGN_HISTORY.md). The original parts were modeled in Autodesk Fusion and rebuilt in SolidCraft. Claude (Anthropic) was used as a tool to model the parts in that software, write the scripts in `cad/`, prepare images of the design and draft this documentation, under the author's direction. The author made the design decisions, printed the parts, tested their fit and is responsible for the content.
 
 ## Acknowledgments
 
