@@ -2,22 +2,26 @@
 
 All sizes are in mm unless they say inches. Measure your sheet with calipers first, because sheet sold as 1/8 in or 1/4 in is often thinner. The sheet for the original build was sold as 1/8 in and measured 2.88.
 
-The sizes below are whole millimeters, so you can mark them with a steel ruler. They were checked against the CAD files of the cage base, the top bracket, the dowels and the corner posts. Panes cut to these rounded sizes haven't been tried in an assembled cage yet.
+The sizes below are whole millimeters, so you can mark them with a steel ruler. They were checked against the CAD files of the cage base, the top bracket, the dowels and the corner posts.
 
 ## Thin acrylic (1/8 in), with corner posts
 
+Cut four panes, all the same size.
+
 | Pane | Qty | Cut width x height | Widths that work |
 | --- | ---: | --- | --- |
-| Back | 1 | 170 x 194 | 169 to 171 |
-| Side | 2 | 167 x 194 | 166 to 168 |
-| Front, removable | 1 | 164 x 194 | 163 to 164.5 |
+| Back, two sides and the removable front | 4 | 164 x 194 | 163 to 164.5 |
+
+Four panes of this size, cut from 1/8 in sheet, fit the original cage. A stray light check isn't recorded here yet, so look for light at the corners before you rely on the cage.
 
 Any height from 193 to 194.5 works. The grooves are 195 apart.
 
-This build needs the four printed corner posts. They fill the rest of the 7.0 groove and stand behind every corner joint, which is why the widths can vary a little.
+This build needs the four printed corner posts. They fill the rest of the 7.0 groove and stand behind every corner, where the panes don't quite meet. In the CAD, each post covers about 14 of the pane's edge, wherever the panes sit in the groove.
 
 - **Sheet up to about 3.0 thick** fits beside this build's 3.85 posts. The most they leave is 3.15.
-- **Thicker sheet, or a printer that prints differently,** needs another post size. [Print the fit coupons](../docs/FIT_COUPONS.md) to find it. The pane sizes above stay the same. With 4.05 posts, keep the back pane at 170.5 or less.
+- **Thicker sheet, or a printer that prints differently,** needs another post size. [Print the fit coupons](../docs/FIT_COUPONS.md) to find it. The pane size stays the same.
+- **Side panes:** push them forward until they touch the front posts. The front pane then can't shift sideways.
+- **Panes from the v1.0.0 cut list,** with a 170 back and 167 sides, also fit in the CAD.
 
 ## Thick acrylic (1/4 in), no corner posts
 
@@ -45,7 +49,7 @@ You score the sheet and snap it, much like window glass.
 ![Cutting layout for the four panes](../images/fit/cut-layout.svg)
 
 1. Leave the protective film on. Practice on a spare piece first.
-2. Mark the cuts in the order shown: two strips 194 tall across the 18 in side, then the widths. Every cut then runs from edge to edge. Mark each new width from the edge you just cut.
+2. Mark the cuts in the order shown: two strips 194 tall across the 18 in side, then two panes, each 164 wide, from each strip. Every cut then runs from edge to edge. Mark the second pane from the edge you just cut.
 3. Lay the steel ruler on the line and clamp it to the table with the ratchet bar clamps. Put scrap under the jaws, and stop when the ruler can't move. Too much pressure can crack the sheet.
 4. Draw the blade along the ruler with light, even pressure, and run every pass right off the edge of the sheet. Repeat until the groove is about a third of the way through. Expect 7 or more passes. Keep your other hand behind the blade.
 5. Move the sheet so that the groove faces up, directly over the table's edge. Clamp a straight board on top, just behind the groove.

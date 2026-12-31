@@ -1,6 +1,6 @@
 # Manifest
 
-What each file is, which revision it holds and what was checked. Prepared December 28, 2026, from version 47 of the Fusion design and the [SolidCraft](https://solidcraft.io) files that match it.
+What each file is, which revision it holds and what was checked. Prepared December 28, 2026, with the thin pane sizes updated December 31, from version 47 of the Fusion design and the [SolidCraft](https://solidcraft.io) files that match it.
 
 ## Printed parts, original design
 
@@ -24,7 +24,7 @@ Each file name exists twice: as `.stl` in `stl/`, and as `.step` in `cad/fusion/
 
 **Checked for every part:** the STL is one closed body, the STEP is one valid solid, and the two agree within 0.1 mm in size and 0.5% in volume. The small differences in volume come from the flat facets of the STL.
 
-**Corner post fit:** picked with printed test coupons and a real pane. The 3.85 mm coupon fitted and let the front pane slide out. The front posts' leg along the door is 3.72 mm, a little looser than that coupon. The full posts haven't been tried in the assembled cage yet.
+**Corner post fit:** picked with printed test coupons and a real pane. The 3.85 mm coupon fitted and let the front pane slide out. The front posts' leg along the door is 3.72 mm, a little looser than that coupon. A check of the full-length posts in the assembled cage isn't recorded here yet.
 
 ## Fit coupons and other post sizes
 
@@ -32,7 +32,7 @@ Each file name exists twice: as `.stl` in `stl/`, and as `.step` in `cad/fusion/
 | --- | --- | --- |
 | `UVShield_LPost_Fit_Coupons_v2` in `stl/coupons/`, `3mf/coupons/` and `cad/corner-posts/coupons/` | Five coupons, 3.85 to 4.25 | Printed and used for this build. The STEP was rebuilt by script and matches the STL in size and volume |
 | `UVShield_LPost_Fit_Coupons_thin` in the same folders | Three coupons, 3.55 to 3.75 | One closed solid each. Not printed yet |
-| `corner-posts-by-size/` in `stl/` and `3mf/`, and `by-size/` in `cad/corner-posts/` | All four posts in 3.55, 3.65, 3.75, 3.85, 3.95 and 4.05 | Each is one valid, closed solid with the right leg thickness, and overlaps nothing in the cage with panes of 170, 167 and 164. The 3.85 set is the same as the posts above. The other sizes haven't been printed |
+| `corner-posts-by-size/` in `stl/` and `3mf/`, and `by-size/` in `cad/corner-posts/` | All four posts in 3.55, 3.65, 3.75, 3.85, 3.95 and 4.05 | Each is one valid, closed solid with the right leg thickness, and overlaps nothing in the cage with 164 mm panes. The 3.85 set is the same as the posts above. The other sizes haven't been printed |
 
 The 3MF projects for the other post sizes and for the thin coupons were made from the saved projects by replacing the parts. They haven't been opened in Bambu Studio yet, so look at the plate before you print.
 
@@ -40,7 +40,7 @@ The 3MF projects for the other post sizes and for the thin coupons were made fro
 
 | File | What it holds | Checked |
 | --- | --- | --- |
-| `cutlists/panes-thin-1-8in.dxf` | Four panes: 170, 167, 167 and 164 x 194 | Four closed outlines, in mm, read back at the right size |
+| `cutlists/panes-thin-1-8in.dxf` | Four panes, all 164 x 194 | Four closed outlines, in mm, read back at the right size. Panes of this size fit the original cage |
 | `cutlists/panes-thick-1-4in.dxf` | Four panes: 178, 171, 171 and 164 x 194 | The same. This set hasn't been tried |
 
 ## SolidCraft files, the main editable set
@@ -69,7 +69,7 @@ The 3MF projects for the other post sizes and for the thin coupons were made fro
 
 | File | What it holds | Checked |
 | --- | --- | --- |
-| `cad/fusion/step/UV_NMR_Photochamber_Assembly.step` | The thin acrylic build: 32 solids. Printed parts and fan block sit where the Fusion assembly has them. The vent cap comes from its own Fusion export. The 2.88 mm panes and the corner posts were added at their design positions. The panes are close to the largest that fit. The cut list has rounded sizes. | All solids valid, 190 x 190 x 225 mm overall, no two parts overlap |
+| `cad/fusion/step/UV_NMR_Photochamber_Assembly.step` | The thin acrylic build: 32 solids. Printed parts and fan block sit where the Fusion assembly has them. The vent cap comes from its own Fusion export. The 2.88 mm panes and the corner posts were added at their design positions. The back and side panes in this file are 170.76 and 167.88 wide, close to the largest that fit. The build uses 164 for all four, as in the cut list. | All solids valid, 190 x 190 x 225 mm overall, no two parts overlap |
 | `cad/fusion/UV_NMR_Photochamber.f3d` | Fusion archive of version 47, with its timeline and some superseded parts | Archive reads in full. Not yet opened in a second copy of Fusion |
 | `cad/corner-posts/corner_posts_v2.py` | Script that writes the four posts, in 3.85 or a size you give it | Its output matches the files here |
 | `cad/corner-posts/fit_coupons.py` | Script that writes the coupons | Its output matches the files here |

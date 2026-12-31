@@ -84,7 +84,7 @@ The Fusion archive holds the design as it was built, with its timeline.
 - **Not in the archive:** the corner posts, which come from the script, and the thin acrylic panes. The panes you see there are the 1/4 in ones.
 - **Older versions:** the archive also keeps some earlier parts that aren't used any more. [`MANIFEST.md`](../MANIFEST.md) lists the current ones.
 
-`cad/fusion/step/UV_NMR_Photochamber_Assembly.step` shows the build with thin acrylic: every printed part, the four panes, the four corner posts and a plain block with holes in place of the fan. It has no screws, inserts, liner or light source.
+`cad/fusion/step/UV_NMR_Photochamber_Assembly.step` shows the build with thin acrylic: every printed part, the four panes, the four corner posts and a plain block with holes in place of the fan. It has no screws, inserts, liner or light source. Its back and side panes, like those in the SolidCraft assembly, are a few millimeters wider than the 164 in the [cut list](../cutlists/acrylic-cutlist.md).
 
 ## Dimensions that have to agree
 

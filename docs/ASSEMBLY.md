@@ -170,7 +170,7 @@ The liner can also be two 1 mm layers, as the [cut list](../cutlists/acrylic-cut
 
 ## 7. Install the fixed panes
 
-![You need: 1 back pane, 170 x 194; 2 side panes, 167 x 194; 4 corner posts, thin panes only](../images/assembly/7-need.svg)
+![You need: 1 back pane, 164 x 194; 2 side panes, 164 x 194; 4 corner posts, thin panes only](../images/assembly/7-need.svg)
 
 These are the sizes for 1/8 in acrylic. The [cut list](../cutlists/acrylic-cutlist.md) also has the sizes for 1/4 in acrylic, which needs no corner posts.
 
@@ -193,6 +193,10 @@ These are the sizes for 1/8 in acrylic. The [cut list](../cutlists/acrylic-cutli
    The arrow points up, and the thinner leg of a front post, marked by the clipped corners, faces the front pane. These are the views from inside the cage:
 
    ![Reading a post before it goes in](../images/assembly/7-5-label.svg)
+
+4. **Thin acrylic only:** push both side panes forward until they touch the front posts. That keeps the front pane from shifting sideways.
+
+   ![Pushing both side panes forward until they touch the front posts](../images/assembly/7-6-forward.svg)
 
 ![The build after section 7](../images/assembly/7-done.svg)
 

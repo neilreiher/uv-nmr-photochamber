@@ -109,7 +109,7 @@ Full label layout: `cad/corner-posts/corner_posts_v2.py`. Named parameters: leg,
 | Top bracket | z 205 |
 | Top cap (as drawn) | no move |
 
-Panes in the model, 2.88 thick x 194 high: back 170.76, sides 167.88, door 164.00. These stand-ins are close to the largest that fit. Cut the real panes to the rounded sizes in the [cut list](../../cutlists/acrylic-cutlist.md): 170, 167 and 164. PTFE liner: 156 x 73 x 2 (one sheet).
+Panes in the model, 2.88 thick x 194 high: back 170.76, sides 167.88, door 164.00. These stand-ins are close to the largest that fit. Cut all four real panes to 164 x 194, as in the [cut list](../../cutlists/acrylic-cutlist.md). PTFE liner: 156 x 73 x 2 (one sheet).
 
 ## Fits to measure after the build
 | Fit | Sizes | Gap |

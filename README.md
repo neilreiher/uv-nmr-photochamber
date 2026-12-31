@@ -83,7 +83,7 @@ These points aren't settled, so check them before you build or publish a result 
 - **Amber acrylic:** the 530 nm cutoff for #2422 comes from the project's notes, with no datasheet behind it yet.
 - **Liner:** one 2 mm sheet or two 1 mm layers. Sizes for both are in the cut list.
 - **[SolidCraft](https://solidcraft.io) files:** they match the original within 0.1 mm, but nothing printed from them has been tested. The STL files in `stl/` come from the original design.
-- **Pane and post fit:** the post size was picked with printed test coupons and a real pane. The full posts and the rounded pane sizes in the cut list haven't been tried together in the assembled cage yet.
+- **Pane and post fit:** the post size was picked with printed test coupons and a real pane. The four thin panes, all cut to 164 x 194 mm, have since been fitted in the cage. A stray light check isn't recorded here yet, and neither is a check of the full-length posts in the assembled cage. The 1/4 in pane set hasn't been tried.
 
 ## Author
 
