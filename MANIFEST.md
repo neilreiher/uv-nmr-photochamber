@@ -24,7 +24,7 @@ Each file name exists twice: as `.stl` in `stl/`, and as `.step` in `cad/fusion/
 
 **Checked for every part:** the STL is one closed body, the STEP is one valid solid, and the two agree within 0.1 mm in size and 0.5% in volume. The small differences in volume come from the flat facets of the STL.
 
-**Corner post fit:** picked with printed test coupons and a real pane. The 3.85 mm coupon fitted and let the front pane slide out. The front posts' leg along the door is 3.72 mm, a little looser than that coupon. A check of the full-length posts in the assembled cage isn't recorded here yet.
+**Corner post fit:** picked with printed test coupons and a real pane. The 3.85 mm coupon fitted and let the front pane slide out. The front posts' leg along the door is 3.72 mm, a little looser than that coupon. The four full-length posts have since been fitted in the cage together with four thin panes, 164 x 194 mm.
 
 ## Fit coupons and other post sizes
 
@@ -40,7 +40,7 @@ The 3MF projects for the other post sizes and for the thin coupons were made fro
 
 | File | What it holds | Checked |
 | --- | --- | --- |
-| `cutlists/panes-thin-1-8in.dxf` | Four panes, all 164 x 194 | Four closed outlines, in mm, read back at the right size. Panes of this size fit the original cage |
+| `cutlists/panes-thin-1-8in.dxf` | Four panes, all 164 x 194 | Four closed outlines, in mm, read back at the right size. Panes of this size fit the original cage with the four corner posts in place |
 | `cutlists/panes-thick-1-4in.dxf` | Four panes: 178, 171, 171 and 164 x 194 | The same. This set hasn't been tried |
 
 ## SolidCraft files, the main editable set

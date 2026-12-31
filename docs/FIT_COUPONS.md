@@ -45,7 +45,7 @@ The room is what the drawing says. A printed part can differ by a tenth or two, 
 
 In every set, the front posts' leg along the door is 0.13 thinner than the coupon size, so that the front pane slides out. In this build that's 3.72.
 
-Only the 3.85 size has been tested, with a coupon. The other sets were checked in CAD: each post is one valid solid, has the right thickness and overlaps nothing in the cage.
+Only the 3.85 size has been tested, first with a coupon and then with the four full posts in the cage. The other sets were checked in CAD: each post is one valid solid, has the right thickness and overlaps nothing in the cage.
 
 ## Need a size in between?
 

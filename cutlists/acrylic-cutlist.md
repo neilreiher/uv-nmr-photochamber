@@ -12,7 +12,7 @@ Cut four panes, all the same size.
 | --- | ---: | --- | --- |
 | Back, two sides and the removable front | 4 | 164 x 194 | 163 to 164.5 |
 
-Four panes of this size, cut from 1/8 in sheet, fit the original cage. A stray light check isn't recorded here yet, so look for light at the corners before you rely on the cage.
+Four panes of this size, cut from 1/8 in sheet, fit the original cage with the four corner posts in place. A stray light check isn't recorded here yet, so look for light at the corners before you rely on the cage.
 
 Any height from 193 to 194.5 works. The grooves are 195 apart.
 

@@ -45,7 +45,7 @@ These come from the saved Bambu Studio projects. The names are general, so they 
 
 The speeds are upper limits. With PCTG, the 6 mm³/s flow limit keeps the 0.20 mm layers at roughly 70 to 80 mm/s, whatever the speed setting says. Set the same limit in your slicer, or lower the speeds.
 
-**What was printed:** the coupons of set v2 were printed with exactly these settings, and they decided the post size. The posts' project uses the same settings plus the brim. The full posts haven't been tried in the assembled cage yet. The other four plates hold the parts of the original build with the settings as saved. There's no print log that ties each part to this exact project.
+**What was printed:** the coupons of set v2 were printed with exactly these settings, and they decided the post size. The posts' project uses the same settings plus the brim. The full posts have since been fitted in the cage with the thin panes. The other four plates hold the parts of the original build with the settings as saved. There's no print log that ties each part to this exact project.
 
 ### By part
 
